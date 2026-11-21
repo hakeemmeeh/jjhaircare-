@@ -51,16 +51,17 @@ export default function HairGoals() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {goals.map((goal) => {
             const Icon = goal.icon;
             return (
               <Link
                 key={goal.title}
                 href={goal.href}
-                className="group flex h-full flex-col rounded-2xl border border-jj-forest/10 bg-white p-6 hover:-translate-y-1 hover:border-jj-accent/40 hover:shadow-[0_24px_50px_-24px_rgba(24,60,50,0.3)] transition-all duration-300"
+                className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-jj-forest/10 bg-white p-6 shadow-[0_12px_30px_-14px_rgba(24,60,50,0.30)] hover:-translate-y-2 hover:border-jj-accent/50 hover:shadow-[0_40px_70px_-24px_rgba(24,60,50,0.45)] transition-all duration-300 ease-out"
               >
-                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-jj-accent/12 text-jj-accent ring-1 ring-jj-accent/25 group-hover:bg-jj-forest group-hover:text-jj-accent transition-colors duration-300">
+                <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-jj-accent transition-transform duration-300 group-hover:scale-x-100" />
+                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-jj-accent/12 text-jj-accent ring-1 ring-jj-accent/25 transition-all duration-300 group-hover:scale-110 group-hover:bg-jj-forest group-hover:text-jj-accent group-hover:shadow-[0_8px_20px_-6px_rgba(196,148,61,0.5)]">
                   <Icon className="h-6 w-6" aria-hidden="true" />
                 </span>
                 <h3 className="mt-5 font-sans text-lg font-semibold text-jj-forest leading-tight">

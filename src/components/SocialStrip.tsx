@@ -88,7 +88,7 @@ export default function SocialStrip() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={`${label}: ${text} Watch on TikTok`}
-                  className={`group relative flex min-h-[190px] h-full flex-col overflow-hidden rounded-2xl border border-jj-forest/10 p-5 text-jj-forest shadow-[0_8px_24px_rgba(24,60,50,0.06)] transition-all duration-300 hover:-translate-y-1 hover:border-jj-accent/40 hover:shadow-[0_20px_40px_-20px_rgba(24,60,50,0.3)] sm:min-h-[205px] sm:p-6 ${tone}`}
+                  className={`group relative flex min-h-[190px] h-full flex-col overflow-hidden rounded-2xl border border-jj-forest/10 p-5 text-jj-forest shadow-[0_14px_34px_-16px_rgba(24,60,50,0.32)] transition-all duration-300 ease-out hover:-translate-y-2 hover:border-jj-accent/50 hover:shadow-[0_40px_70px_-24px_rgba(24,60,50,0.45)] sm:min-h-[205px] sm:p-6 ${tone}`}
                 >
                   <span aria-hidden="true" className="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-jj-accent/15 text-jj-accent ring-1 ring-jj-accent/25"><Headphones className="h-4 w-4" /></span>
                   <span aria-hidden="true" className="font-serif text-xl leading-tight sm:text-2xl">{label}</span>

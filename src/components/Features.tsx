@@ -48,14 +48,14 @@ export default function Features() {
           </p>
         </div>
 
-        <ul className="grid gap-px sm:grid-cols-2 lg:grid-cols-4 overflow-hidden rounded-2xl bg-jj-paper/10 ring-1 ring-jj-paper/10">
+        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {ingredients.map(({ name, text, href, product, image }) => (
-            <li key={name} className="bg-jj-forest">
+            <li key={name}>
               <Link
                 href={href}
-                className="group flex h-full flex-col gap-5 p-6 md:p-8 transition-colors duration-300 hover:bg-jj-forest-soft"
+                className="group flex h-full flex-col gap-5 rounded-2xl bg-jj-forest-soft p-6 md:p-7 ring-1 ring-jj-paper/10 shadow-[0_18px_40px_-22px_rgba(0,0,0,0.6)] hover:-translate-y-2 hover:ring-jj-accent/50 hover:shadow-[0_40px_70px_-24px_rgba(0,0,0,0.75)] transition-all duration-300 ease-out"
               >
-                <span className="relative h-14 w-14 overflow-hidden rounded-full ring-1 ring-jj-accent/40 transition-transform duration-300 group-hover:scale-105">
+                <span className="relative h-14 w-14 overflow-hidden rounded-full ring-2 ring-jj-accent/50 transition-transform duration-300 group-hover:scale-110 group-hover:shadow-[0_10px_24px_-8px_rgba(196,148,61,0.6)]">
                   <Image
                     src={image}
                     alt={name}
@@ -66,7 +66,7 @@ export default function Features() {
                 </span>
                 <span className="flex flex-1 flex-col">
                   <span className="font-serif text-2xl text-jj-paper">{name}</span>
-                  <span className="mt-2 text-jj-paper/70 font-light leading-relaxed">{text}</span>
+                  <span className="mt-2 text-sm text-jj-paper/70 font-light leading-relaxed">{text}</span>
                   <span className="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-medium tracking-[0.02em] text-jj-accent">
                     {product}
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
