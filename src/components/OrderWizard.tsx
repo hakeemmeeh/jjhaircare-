@@ -78,7 +78,8 @@ export default function OrderWizard() {
       lines.push("", "I'd like to order:");
       chosen.forEach((p) => lines.push(`- ${qty[p.slug]} x ${p.name}${p.price ? ` (${p.price} each)` : ""}`));
       if (total) lines.push(`Products total: KES ${total.toLocaleString("en-US")} (before delivery)`);
-      lines.push("", `Delivery: ${area === "nairobi" ? "Nairobi, by rider" : "Outside Nairobi, by parcel"} - ${place.trim()}`);
+      lines.push("", `Delivery: ${area === "nairobi" ? "Nairobi, by rider (same/next day)" : "Outside Nairobi, by parcel (1-3 business days)"} - ${place.trim()}`);
+      lines.push("Payment: pay on delivery or M-Pesa on confirmation");
       if (note.trim()) lines.push("", `Note: ${note.trim()}`);
     } else {
       const topic = INTENTS.find((i) => i.id === intent)?.label ?? "Enquiry";
@@ -217,7 +218,7 @@ export default function OrderWizard() {
         <fieldset>
           <legend className={legendCls}>Where should we deliver?</legend>
           <p className={subCls}>We confirm the delivery cost and timing on WhatsApp.</p>
-          <div className="grid sm:grid-cols-2 gap-3 mb-7">
+          <div className="grid sm:grid-cols-2 gap-3 mb-4">
             {(
               [
                 { id: "nairobi", label: "In Nairobi", hint: "Delivered by rider", icon: Bike },
@@ -239,6 +240,18 @@ export default function OrderWizard() {
                 </button>
               );
             })}
+          </div>
+
+          <div className="mb-6 space-y-1.5 rounded-2xl bg-jj-black/5 px-5 py-4 text-sm leading-relaxed text-jj-charcoal/75">
+            <p>
+              <span className="font-medium text-jj-black">Payment:</span> pay on delivery, or M-Pesa once we confirm.
+            </p>
+            <p>
+              <span className="font-medium text-jj-black">Timing:</span>{" "}
+              {area === "other"
+                ? "outside Nairobi, 1–3 business days by parcel."
+                : "Nairobi, same or next day by rider."}
+            </p>
           </div>
           {area && (
             <div className="jj-step-in">
@@ -320,7 +333,14 @@ export default function OrderWizard() {
                   <span className="text-jj-black text-right">
                     {area === "nairobi" ? "Nairobi, by rider" : "Outside Nairobi, by parcel"}
                     <span className="block text-sm text-jj-charcoal/70">{place.trim()}</span>
+                    <span className="block text-sm text-jj-charcoal/60">
+                      {area === "nairobi" ? "Same / next day" : "1–3 business days"}
+                    </span>
                   </span>
+                </div>
+                <div className="flex items-start justify-between gap-4 border-b border-jj-black/10 px-5 py-4">
+                  <span className="text-sm text-jj-charcoal/70">Payment</span>
+                  <span className="text-jj-black text-right">Pay on delivery or M-Pesa on confirmation</span>
                 </div>
                 {note.trim() && (
                   <div className="flex items-start justify-between gap-4 border-b border-jj-black/10 px-5 py-4">
@@ -385,6 +405,15 @@ export default function OrderWizard() {
           Open WhatsApp
         </a>
       </p>
+      {isOrder && (
+        <p className="mt-3 text-center text-xs text-jj-charcoal/60">
+          Changed your mind? We offer returns &amp; exchanges —{" "}
+          <a href="/returns" className="underline underline-offset-2 text-jj-charcoal/80">
+            see our policy
+          </a>
+          .
+        </p>
+      )}
     </div>
   );
 }
