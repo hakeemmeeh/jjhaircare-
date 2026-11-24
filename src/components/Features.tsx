@@ -1,66 +1,73 @@
 import Link from "next/link";
-import { ArrowRight, Droplets, Flower2, Leaf, Sprout } from "lucide-react";
+import Image from "next/image";
+import { ArrowRight } from "lucide-react";
 
 const ingredients = [
   {
-    icon: Flower2,
     name: "Hibiscus",
     text: "With shea butter and aloe vera in our Hibiscus Hair Butter.",
     href: "/products/hibiscus-hair-butter",
     product: "Hibiscus Hair Butter",
+    image: "/images/hibiscus-hair-butter-ad.webp",
   },
   {
-    icon: Leaf,
     name: "Moringa",
     text: "The heart of our rich, creamy Moringa Hair Butter.",
     href: "/products/moringa-hair-butter",
     product: "Moringa Hair Butter",
+    image: "/images/moringa-hair-butter-ad.webp",
   },
   {
-    icon: Sprout,
     name: "Honey & neem",
     text: "Infused in the Scalp Detox Mask to detoxify, hydrate and repair.",
     href: "/products/scalp-detox-mask",
     product: "Scalp Detox Mask",
+    image: "/images/scalp-detox-studio.png",
   },
   {
-    icon: Droplets,
     name: "Herbal oils",
     text: "A 100% natural blend in our Herbal Hair Oil, for scalp and strands.",
     href: "/products/herbal-hair-oil",
     product: "Herbal Hair Oil",
+    image: "/images/herbal-hair-oil-marble.png",
   },
 ];
 
 /** Home: what goes into the products, each card linking to the product it is in. */
 export default function Features() {
   return (
-    <section aria-labelledby="ingredients-heading" className="bg-[#EBE3D5] px-6 md:px-12 py-14 md:py-20">
+    <section aria-labelledby="ingredients-heading" className="bg-jj-forest px-6 md:px-12 py-20 md:py-28">
       <div className="mx-auto max-w-6xl">
-        <div className="max-w-2xl mb-10 md:mb-12">
-          <p className="font-mono text-xs uppercase tracking-widest text-jj-olive mb-3">The JJ Haircare difference</p>
-          <h2 id="ingredients-heading" className="font-serif text-3xl md:text-4xl text-jj-black leading-tight mb-4">
-            Plant-based, <span className="italic text-jj-olive">and you can name every one</span>
+        <div className="max-w-2xl mb-12 md:mb-16">
+          <p className="eyebrow mb-4">The JJ Haircare difference</p>
+          <h2 id="ingredients-heading" className="font-serif text-3xl md:text-5xl text-jj-paper leading-[1.1] mb-5 text-balance">
+            Plant-based, and you can <span className="text-jj-accent">name every one.</span>
           </h2>
-          <p className="text-jj-charcoal/80 font-light leading-relaxed">
+          <p className="text-jj-paper/70 text-lg font-light leading-relaxed max-w-xl">
             Our formulas start with ingredients from nature. Here is what goes into each product.
           </p>
         </div>
 
-        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {ingredients.map(({ icon: Icon, name, text, href, product }) => (
+        <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {ingredients.map(({ name, text, href, product, image }) => (
             <li key={name}>
               <Link
                 href={href}
-                className="group flex h-full items-start gap-4 rounded-2xl border border-jj-black/10 bg-white/70 p-5 transition-all duration-200 hover:-translate-y-1 hover:border-jj-black/50 hover:shadow-lg lg:flex-col lg:gap-5 lg:p-6"
+                className="group flex h-full flex-col gap-5 rounded-2xl bg-jj-forest-soft p-6 md:p-7 ring-1 ring-jj-paper/10 shadow-[0_18px_40px_-22px_rgba(0,0,0,0.6)] hover:-translate-y-2 hover:ring-jj-accent/50 hover:shadow-[0_40px_70px_-24px_rgba(0,0,0,0.75)] transition-all duration-300 ease-out"
               >
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-jj-black/5 text-jj-black transition-colors group-hover:bg-jj-black group-hover:text-white">
-                  <Icon className="h-5 w-5" aria-hidden="true" />
+                <span className="relative h-14 w-14 overflow-hidden rounded-full ring-2 ring-jj-accent/50 transition-transform duration-300 group-hover:scale-110 group-hover:shadow-[0_10px_24px_-8px_rgba(196,148,61,0.6)]">
+                  <Image
+                    src={image}
+                    alt={name}
+                    fill
+                    sizes="56px"
+                    className="object-cover"
+                  />
                 </span>
                 <span className="flex flex-1 flex-col">
-                  <span className="font-serif text-xl text-jj-black">{name}</span>
-                  <span className="mt-1.5 text-jj-charcoal/80 font-light leading-relaxed">{text}</span>
-                  <span className="mt-4 inline-flex items-center gap-2 text-sm uppercase tracking-wider text-jj-black">
+                  <span className="font-serif text-2xl text-jj-paper">{name}</span>
+                  <span className="mt-2 text-sm text-jj-paper/70 font-light leading-relaxed">{text}</span>
+                  <span className="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-medium tracking-[0.02em] text-jj-accent">
                     {product}
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                   </span>
