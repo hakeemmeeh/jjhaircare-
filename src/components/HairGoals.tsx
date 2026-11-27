@@ -7,24 +7,28 @@ const goals = [
   {
     title: "Deep hydration",
     line: "For thirsty strands that need lasting moisture.",
+    product: "Hibiscus Hair Butter",
     href: "/products/hibiscus-hair-butter",
     icon: Droplet,
   },
   {
     title: "Growth & strength",
     line: "Edges, length, and resilience without heaviness.",
+    product: "Herbal Hair Oil",
     href: "/products/herbal-hair-oil",
     icon: Sprout,
   },
   {
     title: "Scalp balance",
     line: "Refresh the root—clarity without stripping.",
+    product: "Scalp Detox Mask",
     href: "/products/scalp-detox-mask",
     icon: Wind,
   },
   {
     title: "Shine & definition",
     line: "Frizz down, brilliance up—lightweight finish.",
+    product: "Hair Mist",
     href: "/products/hair-mist",
     icon: Sparkles,
   },
@@ -71,7 +75,7 @@ export default function HairGoals() {
                   {goal.line}
                 </p>
                 <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-jj-forest group-hover:text-jj-accent transition-colors">
-                  Shop
+                  Shop {goal.product}
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>
               </Link>

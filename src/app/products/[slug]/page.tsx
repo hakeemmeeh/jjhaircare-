@@ -117,7 +117,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           <div className="flex flex-col lg:flex-row gap-12 lg:gap-24 items-start">
             
             {/* Left: Product Image */}
-            <div className="w-full lg:w-1/2">
+            <div className="w-full lg:sticky lg:top-32 lg:w-1/2 lg:self-start">
               <ProductGallery
                 images={[product.image, ...(product.gallery ?? [])]}
                 alt={product.name}
@@ -156,6 +156,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               <p className="text-lg text-jj-charcoal/80 font-light leading-relaxed mb-4">
                 {product.description}
               </p>
+              <div className="mb-6 rounded-2xl border border-jj-black/10 bg-white/60 px-5 py-4">
+                <p className="text-xs font-semibold uppercase tracking-widest text-jj-gold mb-2">Good for</p>
+                <p className="text-sm text-jj-charcoal/80 leading-relaxed">{product.hairTypes}</p>
+              </div>
               <p className="text-base text-jj-charcoal/70 font-light leading-relaxed mb-8">
                 Made in Nairobi, Kenya. Order on WhatsApp or call{" "}
                 <a href={`tel:+${WHATSAPP_NUMBER}`} className="underline underline-offset-4 hover:text-jj-black">
@@ -173,6 +177,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 <MessageCircle className="h-5 w-5" aria-hidden="true" />
                 Order on WhatsApp{product.price ? ` — ${product.price}` : ""}
               </a>
+              <p className="mt-3 text-sm text-jj-charcoal/70">
+                WhatsApp opens with your order message ready. Review it and tap Send to place your order.
+              </p>
 
               <ul className="mt-6 mb-10 grid gap-3 sm:grid-cols-2">
                 <li className="flex items-center gap-3 rounded-2xl border border-jj-black/10 bg-white/60 px-4 py-3">
@@ -221,10 +228,6 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                   {
                     title: "Ingredients",
                     body: <p className="text-jj-charcoal/70 font-light leading-relaxed">{product.ingredients}</p>,
-                  },
-                  {
-                    title: "Good for",
-                    body: <p className="text-jj-charcoal/70 font-light leading-relaxed">{product.hairTypes}</p>,
                   },
                 ].map((item, i) => (
                   <details key={item.title} open={i === 0} className="group border-b border-jj-black/10">

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight, Bike, Check, HelpCircle, MessageCircle, Minus, Package, Plus, ShoppingBag, Sparkles, Store } from "lucide-react";
 import { PRODUCTS } from "@/data/products";
 import { whatsappOrderUrl } from "@/data/site-config";
@@ -49,12 +50,15 @@ const subCls = "text-jj-charcoal/70 mb-6";
 /** Step-by-step order / enquiry form. Builds one complete WhatsApp message at the end. */
 export default function OrderWizard() {
   const [step, setStep] = useState(0);
+  const [direction, setDirection] = useState(1);
+  const reduceMotion = useReducedMotion();
   const [intent, setIntent] = useState<Intent | null>(null);
   const [qty, setQty] = useState<Record<string, number>>({});
   const [area, setArea] = useState<Area | null>(null);
   const [place, setPlace] = useState("");
   const [name, setName] = useState("");
   const [note, setNote] = useState("");
+  const [reminderOptIn, setReminderOptIn] = useState(false);
 
   const isOrder = intent === "order";
   const steps = isOrder ? ["need", "products", "delivery", "details", "review"] : ["need", "details", "review"];
@@ -81,6 +85,12 @@ export default function OrderWizard() {
       lines.push("", `Delivery: ${area === "nairobi" ? "Nairobi, by rider (same/next day)" : "Outside Nairobi, by parcel (1-3 business days)"} - ${place.trim()}`);
       lines.push("Payment: pay on delivery or M-Pesa on confirmation");
       if (note.trim()) lines.push("", `Note: ${note.trim()}`);
+      if (reminderOptIn) {
+        lines.push(
+          "",
+          "I agree to receive occasional product and routine reminders from JJ Haircare on WhatsApp. I can opt out at any time by messaging JJ Haircare.",
+        );
+      }
     } else {
       const topic = INTENTS.find((i) => i.id === intent)?.label ?? "Enquiry";
       lines.push(`Topic: ${topic}`, "", note.trim());
@@ -108,7 +118,15 @@ export default function OrderWizard() {
         </div>
       </div>
 
-      <div key={current} className="jj-step-in">
+      <AnimatePresence mode="wait" initial={false} custom={direction}>
+      <motion.div
+        key={current}
+        custom={direction}
+        initial={reduceMotion ? false : { opacity: 0, x: direction * 12 }}
+        animate={{ opacity: 1, x: 0 }}
+        exit={reduceMotion ? undefined : { opacity: 0, x: direction * -12 }}
+        transition={{ duration: reduceMotion ? 0 : 0.2, ease: "easeOut" }}
+      >
       {current === "need" && (
         <fieldset>
           <legend className={legendCls}>What do you need?</legend>
@@ -124,6 +142,7 @@ export default function OrderWizard() {
                   aria-pressed={on}
                   onClick={() => {
                     setIntent(i.id);
+                    setDirection(1);
                     setStep(1);
                   }}
                   className={optionCls(on)}
@@ -298,6 +317,24 @@ export default function OrderWizard() {
                 className={`${inputCls} resize-none`}
               />
             </div>
+            {isOrder && (
+              <div>
+                <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-jj-black/10 bg-white/60 p-4 text-sm leading-relaxed text-jj-charcoal/80">
+                  <input
+                    type="checkbox"
+                    checked={reminderOptIn}
+                    onChange={(event) => setReminderOptIn(event.target.checked)}
+                    className="mt-1 h-4 w-4 shrink-0 accent-jj-black"
+                  />
+                  <span>
+                    I&apos;d like occasional product and routine reminders from JJ Haircare on WhatsApp. This is optional; you can opt out at any time by messaging us.
+                  </span>
+                </label>
+                <p className="mt-2 text-xs text-jj-charcoal/60">
+                  If selected, this permission is added to your WhatsApp message. Nothing is sent until you review and send it.
+                </p>
+              </div>
+            )}
           </div>
         </div>
       )}
@@ -368,11 +405,12 @@ export default function OrderWizard() {
           </div>
         </div>
       )}
-      </div>
+      </motion.div>
+      </AnimatePresence>
 
       <div className="mt-9 flex flex-wrap items-center justify-between gap-4 border-t border-jj-black/10 pt-6">
         {step > 0 ? (
-          <button type="button" onClick={() => setStep((s) => s - 1)} className={ghostBtn}>
+          <button type="button" onClick={() => { setDirection(-1); setStep((s) => s - 1); }} className={ghostBtn}>
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             Back
           </button>
@@ -382,11 +420,11 @@ export default function OrderWizard() {
         {current === "review" ? (
           <a href={whatsappOrderUrl(message())} target="_blank" rel="noopener noreferrer" className={primaryBtn}>
             <MessageCircle className="h-5 w-5" aria-hidden="true" />
-            Send on WhatsApp
+            Open WhatsApp to send
           </a>
         ) : (
           current !== "need" && (
-            <button type="button" disabled={!canNext} onClick={() => setStep((s) => s + 1)} className={primaryBtn}>
+            <button type="button" disabled={!canNext} onClick={() => { setDirection(1); setStep((s) => s + 1); }} className={primaryBtn}>
               Continue
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </button>
