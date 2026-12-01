@@ -1,4 +1,4 @@
-export const SITE_URL = "https://jjhaircare.vercel.app";
+export const SITE_URL = "https://www.jjhaircare.com";
 export const SITE_NAME = "JJ Haircare";
 export const HOME_TITLE = "Natural Hair Care in Nairobi, Kenya | JJ Haircare";
 export const HOME_SHARE_DESCRIPTION =

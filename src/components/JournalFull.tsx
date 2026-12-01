@@ -38,7 +38,7 @@ export default function JournalFull() {
             It started with frustration. Walking down store aisles, looking at shelves filled with products that promised moisture but delivered nothing but buildup and breakage. The ingredients lists were full of words we couldn&apos;t pronounce—sulfates, silicones, parabens—things that stripped our natural hair of its life and vitality.
           </p>
           
-          <h3 className="font-serif text-3xl md:text-5xl text-jj-black mt-12 md:mt-20 mb-6 md:mb-8">Taking Matters into Our Own Hands</h3>
+          <h2 className="font-serif text-3xl md:text-5xl text-jj-black mt-12 md:mt-20 mb-6 md:mb-8">Taking Matters into Our Own Hands</h2>
           
           <p>
             We realized that if we wanted products that actually nourished our coils, curls, and locs, we had to make them ourselves. We started sourcing ethical, unrefined shea butter from Ghana, cold-pressed Jamaican Black Castor oil, and pure essential oils.
@@ -53,7 +53,7 @@ export default function JournalFull() {
             </span>
           </blockquote>
 
-          <h3 className="font-serif text-3xl md:text-5xl text-jj-black mt-12 md:mt-20 mb-6 md:mb-8">From Friends and Family to the World</h3>
+          <h2 className="font-serif text-3xl md:text-5xl text-jj-black mt-12 md:mt-20 mb-6 md:mb-8">From Friends and Family to the World</h2>
           
           <p>
             At first, the products were just for personal use. But soon, friends started noticing the difference. Hair that had been dry for years was suddenly thriving. Breakage stopped. Shine returned. We started giving away small mason jars of our handcrafted hair butter. Word spread, and soon, those friends were asking for more, and bringing their friends along with them.

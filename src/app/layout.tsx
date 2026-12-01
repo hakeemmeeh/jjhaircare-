@@ -45,6 +45,20 @@ const organizationJsonLd = {
       ],
       sameAs: [SOCIALS.instagram, SOCIALS.tiktok],
     },
+    {
+      "@type": "OnlineStore",
+      "@id": `${SITE_URL}/#store`,
+      name: SITE_NAME,
+      url: `${SITE_URL}/`,
+      email: CONTACT_EMAIL,
+      telephone: PHONE_E164,
+      address: { "@type": "PostalAddress", addressLocality: "Nairobi", addressCountry: "KE" },
+      areaServed: [
+        { "@type": "City", name: "Nairobi" },
+        { "@type": "Country", name: "Kenya" },
+      ],
+      parentOrganization: { "@id": `${SITE_URL}/#organization` },
+    },
   ],
 };
 

@@ -22,7 +22,7 @@ export default function ReturnsPage() {
 
             <p>We accept returns within 30 days of delivery on unopened, unused products in original packaging. Sale items and gift cards are final sale.</p>
 
-            <h3 className="text-2xl mt-12 mb-6">How it Works</h3>
+            <h2 className="text-2xl mt-12 mb-6">How it Works</h2>
             <ol className="space-y-3 mb-8">
               <li>Email <a href="mailto:jjherbal744@gmail.com">jjherbal744@gmail.com</a> with your order number.</li>
               <li>We&apos;ll reply within 24 hours with return instructions.</li>
@@ -31,7 +31,7 @@ export default function ReturnsPage() {
 
             <p>For exchanges, initiate a return and place a new order.</p>
 
-            <h3 className="text-2xl mt-12 mb-6">Damaged Products</h3>
+            <h2 className="text-2xl mt-12 mb-6">Damaged Products</h2>
             <p>Email us within 7 days with a photo — we&apos;ll replace it free, no return needed. Return shipping is the customer&apos;s responsibility unless the product arrived damaged or defective.</p>
           </div>
         </div>

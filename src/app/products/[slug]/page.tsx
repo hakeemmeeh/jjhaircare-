@@ -77,6 +77,18 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             price: product.price.replace(/[^0-9.]/g, ''),
             availability: 'https://schema.org/InStock',
             itemCondition: 'https://schema.org/NewCondition',
+            shippingDetails: {
+              '@type': 'OfferShippingDetails',
+              shippingDestination: [
+                { '@type': 'DefinedRegion', addressCountry: 'KE', addressRegion: 'Nairobi' },
+                { '@type': 'DefinedRegion', addressCountry: 'KE' },
+              ],
+              deliveryTime: {
+                '@type': 'ShippingDeliveryTime',
+                handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' },
+                transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 3, unitCode: 'DAY' },
+              },
+            },
           },
         }
       : {}),

@@ -39,7 +39,7 @@ export default function ContactPage() {
             >
               <div className="space-y-12">
                 <div>
-                  <h3 className="font-serif text-3xl text-jj-black mb-6">Get in Touch</h3>
+                  <h2 className="font-serif text-3xl text-jj-black mb-6">Get in Touch</h2>
                   <div className="space-y-6">
                     <a href="mailto:jjherbal744@gmail.com" className="flex items-center gap-4 text-jj-charcoal/80 hover:text-jj-nude transition-colors group">
                       <div className="w-12 h-12 rounded-full border border-jj-black/10 flex items-center justify-center group-hover:border-jj-nude transition-colors">
@@ -76,7 +76,7 @@ export default function ContactPage() {
                 </div>
 
                 <div>
-                  <h3 className="font-serif text-2xl text-jj-black mb-4">Business Hours</h3>
+                  <h2 className="font-serif text-2xl text-jj-black mb-4">Business Hours</h2>
                   <p className="text-jj-charcoal/70">Monday – Friday<br/>9:00 AM – 6:00 PM (EAT)</p>
                   <p className="text-jj-charcoal/70 mt-2 ">We typically respond within 24 hours.</p>
                 </div>
@@ -85,7 +85,7 @@ export default function ContactPage() {
               {/* FAQ CTA */}
               <div className="mt-16 bg-[#EBE3D5] rounded-3xl p-8 border border-jj-black/5 relative overflow-hidden group">
                 <div className="absolute -right-10 -bottom-10 w-40 h-40 bg-jj-nude/20 rounded-full blur-2xl group-hover:scale-150 transition-transform duration-700"></div>
-                <h3 className="font-serif text-2xl text-jj-black mb-2 relative z-10">Have a common question?</h3>
+                <h2 className="font-serif text-2xl text-jj-black mb-2 relative z-10">Have a common question?</h2>
                 <p className="text-jj-charcoal/70 mb-6 relative z-10">Check our FAQ for instant answers on shipping, formulations, and more.</p>
                 <Link href="/faq" className="inline-flex items-center gap-2 text-jj-black font-semibold hover:text-jj-olive transition-colors relative z-10">
                   View FAQ <ArrowRight className="w-4 h-4" />
