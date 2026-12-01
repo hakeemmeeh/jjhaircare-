@@ -4,9 +4,9 @@ import JournalFull from "@/components/JournalFull";
 import Footer from "@/components/Footer";
 
 export const metadata = pageMeta({
-  title: "Our Journal — How JJ Haircare Began",
+  title: "Our Journal — JJ Haircare Story & Guides",
   description:
-    "The origin story of JJ Haircare: how three founders in Nairobi set out to bring simple, plant-based hair care to every crown.",
+    "Read the story behind JJ Haircare and practical natural hair care guides from Nairobi.",
   path: "/journal",
 });
 

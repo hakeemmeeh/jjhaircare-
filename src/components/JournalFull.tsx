@@ -1,5 +1,7 @@
 
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export default function JournalFull() {
   return (
@@ -69,6 +71,28 @@ export default function JournalFull() {
             </p>
           </div>
         </div>
+
+        <section aria-labelledby="journal-guides-heading" className="mx-auto mt-20 max-w-3xl border-t border-jj-gold/20 pt-12">
+          <p className="mb-3 text-sm font-medium uppercase tracking-wider text-jj-nude">From our Journal</p>
+          <h2 id="journal-guides-heading" className="mb-6 font-serif text-3xl text-jj-black md:text-4xl">
+            Practical hair care notes
+          </h2>
+          <Link
+            href="/journal/oil-and-moisture"
+            className="group flex flex-col gap-5 rounded-2xl border border-jj-black/10 bg-white/50 p-6 transition-colors hover:border-jj-gold/50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-jj-forest sm:flex-row sm:items-center sm:justify-between"
+          >
+            <span>
+              <span className="block font-serif text-2xl text-jj-black">Does Hair Oil Moisturise Hair?</span>
+              <span className="mt-2 block text-base leading-relaxed text-jj-charcoal/75">
+                A practical guide to the difference between oil and hydration, inspired by our social video.
+              </span>
+            </span>
+            <span className="inline-flex min-h-11 shrink-0 items-center gap-2 text-sm font-medium text-jj-forest">
+              Read the guide
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+            </span>
+          </Link>
+        </section>
       </div>
     </section>
   );
