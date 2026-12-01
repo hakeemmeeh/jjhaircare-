@@ -28,7 +28,7 @@ export default function TestimonialsPage() {
           <div className="mx-auto max-w-6xl">
             <p className="font-mono text-xs uppercase tracking-widest text-jj-gold mb-4">Real results</p>
             <h1 className="font-serif text-4xl md:text-6xl text-jj-black leading-tight mb-6">
-              See it <span className="text-jj-olive">on real hair</span>
+              JJ Haircare <span className="text-jj-olive">Customer Stories</span>
             </h1>
             <p className="text-lg md:text-xl text-jj-charcoal/80 font-light leading-relaxed max-w-2xl">
               Our customers share their routines and results on TikTok and Instagram. Have a look, then share yours.

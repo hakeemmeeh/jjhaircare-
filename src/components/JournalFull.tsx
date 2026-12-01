@@ -14,8 +14,8 @@ export default function JournalFull() {
           </div>
           
           <h1 className="font-serif text-4xl md:text-7xl lg:text-8xl text-jj-black leading-tight mb-8 md:mb-12">
-            It Began in <br className="hidden md:block" />
-            <span className="text-jj-olive">the Kitchen.</span>
+            The Story Behind <br className="hidden md:block" />
+            <span className="text-jj-olive">JJ Haircare</span>
           </h1>
           
           <div className="max-w-3xl mx-auto aspect-[1672/941] relative rounded-sm overflow-hidden border border-jj-gold/30 shadow-lg mb-16">
