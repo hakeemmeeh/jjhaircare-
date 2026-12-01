@@ -21,8 +21,8 @@ const ingredients = [
     image: "/images/moringa-hair-butter-ad.webp",
   },
   {
-    name: "Honey & neem",
-    text: "Infused in the Scalp Detox Mask to detoxify, hydrate and repair.",
+    name: "Qasil & flaxseed",
+    text: "Featured with honey, rice protein and vitamin B5 in our Scalp Detox Mask.",
     href: "/products/scalp-detox-mask",
     product: "Scalp Detox Mask",
     image: "/images/scalp-detox-studio.png",
@@ -46,7 +46,7 @@ export default function Features() {
         <div className="max-w-2xl mb-12 md:mb-16">
           <p className="eyebrow mb-4">The JJ Haircare difference</p>
           <h2 id="ingredients-heading" className="font-serif text-3xl md:text-5xl text-jj-paper leading-[1.1] mb-5 text-balance">
-            Plant-based, and you can <span className="text-jj-accent">name every one.</span>
+            Plant-based, and you can <span className="text-jj-gold">name every one.</span>
           </h2>
           <p className="text-jj-paper/70 text-lg font-light leading-relaxed max-w-xl">
             Our formulas start with ingredients from nature. Here is what goes into each product.
@@ -78,7 +78,7 @@ export default function Features() {
                 <span className="flex flex-1 flex-col">
                   <span className="font-serif text-2xl text-jj-paper">{name}</span>
                   <span className="mt-2 text-sm text-jj-paper/70 font-light leading-relaxed">{text}</span>
-                  <span className="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-medium tracking-[0.02em] text-jj-accent">
+                  <span className="mt-auto pt-5 inline-flex items-center gap-2 text-sm font-medium tracking-[0.02em] text-jj-gold">
                     {product}
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                   </span>

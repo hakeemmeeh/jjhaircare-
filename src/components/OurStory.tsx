@@ -35,7 +35,7 @@ export default function OurStory() {
             </div>
 
             <h2 className="font-serif text-4xl md:text-5xl lg:text-6xl text-jj-forest mb-8 leading-[1.1] text-balance">
-              It Began in <span className="text-jj-accent">the Kitchen.</span>
+              It Began in <span className="text-jj-gold">the Kitchen.</span>
             </h2>
 
             <div className="pl-6 border-l border-jj-accent/40 mb-8 space-y-4">
@@ -49,9 +49,9 @@ export default function OurStory() {
 
             <Link
               href="/about"
-              className="inline-flex items-center gap-3 text-jj-forest hover:text-jj-accent transition-colors group text-sm font-medium tracking-[0.06em]"
+              className="inline-flex items-center gap-3 text-jj-forest hover:text-jj-gold transition-colors group text-sm font-medium tracking-[0.06em]"
             >
-              <span className="border-b border-jj-forest/40 group-hover:border-jj-accent pb-1 transition-colors">Read the Full Story</span>
+              <span className="border-b border-jj-forest/40 group-hover:border-jj-gold pb-1 transition-colors">Read the Full Story</span>
               <span className="w-9 h-9 rounded-full border border-jj-forest/20 flex items-center justify-center group-hover:border-jj-accent transition-colors">
                 <ArrowRight className="w-4 h-4" />
               </span>

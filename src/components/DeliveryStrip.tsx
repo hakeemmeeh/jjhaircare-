@@ -16,15 +16,15 @@ export default function DeliveryStrip() {
         <div>
           <p className="eyebrow mb-4">Ordering &amp; delivery</p>
           <h2 id="delivery-heading" className="font-serif text-3xl md:text-4xl text-jj-forest leading-[1.1] mb-5 text-balance">
-            Order on WhatsApp. <span className="text-jj-accent">We bring it to you.</span>
+            Order on WhatsApp. <span className="text-jj-gold">We bring it to you.</span>
           </h2>
           <ul className="space-y-3 text-jj-charcoal/75 font-light mb-8">
             <li className="flex items-start gap-3">
-              <Bike className="h-5 w-5 mt-1 shrink-0 text-jj-accent" aria-hidden="true" />
+              <Bike className="h-5 w-5 mt-1 shrink-0 text-jj-gold" aria-hidden="true" />
               <span><strong className="font-medium text-jj-forest">Nairobi:</strong> delivered by rider.</span>
             </li>
             <li className="flex items-start gap-3">
-              <Package className="h-5 w-5 mt-1 shrink-0 text-jj-accent" aria-hidden="true" />
+              <Package className="h-5 w-5 mt-1 shrink-0 text-jj-gold" aria-hidden="true" />
               <span><strong className="font-medium text-jj-forest">Other towns:</strong> sent by parcel.</span>
             </li>
           </ul>
@@ -38,7 +38,7 @@ export default function DeliveryStrip() {
               <MessageCircle className="w-5 h-5" aria-hidden="true" />
               Order on WhatsApp
             </a>
-            <Link href="/shipping" className="py-3 text-sm font-medium tracking-[0.06em] text-jj-forest hover:text-jj-accent transition-colors">
+            <Link href="/shipping" className="py-3 text-sm font-medium tracking-[0.06em] text-jj-forest hover:text-jj-gold transition-colors">
               Delivery details →
             </Link>
           </div>
@@ -47,7 +47,7 @@ export default function DeliveryStrip() {
         <ol className="grid sm:grid-cols-3 gap-6">
           {steps.map((s) => (
             <li key={s.n} className="border-t-2 border-jj-accent pt-5">
-              <span className="font-mono text-sm text-jj-accent">{s.n}</span>
+              <span className="font-mono text-sm text-jj-gold">{s.n}</span>
               <h3 className="font-serif text-xl text-jj-forest mt-2 mb-2">{s.title}</h3>
               <p className="text-jj-charcoal/75 font-light leading-relaxed">{s.text}</p>
             </li>

@@ -151,7 +151,7 @@ export default function Hero() {
 
           <h1 className="font-serif text-[2.6rem] leading-[1.06] sm:text-6xl lg:text-5xl xl:text-6xl 2xl:text-7xl text-jj-forest tracking-tight mb-7 text-balance">
             Natural hair care,{" "}
-            <span className="block text-jj-accent">made in Nairobi.</span>
+            <span className="block text-jj-gold">made in Nairobi.</span>
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-jj-charcoal/70 leading-relaxed max-w-md mb-9 md:mb-11">

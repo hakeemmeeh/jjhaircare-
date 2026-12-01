@@ -9,7 +9,7 @@ export default function ProductCard({
   product,
   sizes = "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw",
 }: {
-  product: Pick<Product, "name" | "slug" | "description" | "tagline" | "price" | "image" | "hoverImage" | "imageFit" | "badge" | "rating" | "reviewCount">;
+  product: Pick<Product, "name" | "slug" | "description" | "tagline" | "price" | "image" | "hoverImage" | "imageFit" | "badge">;
   sizes?: string;
 }) {
   const fit = product.imageFit ?? "cover";
@@ -40,7 +40,7 @@ export default function ProductCard({
 
         {/* Corner badge */}
         {product.badge && (
-          <span className="absolute left-4 top-4 z-10 rounded-full bg-white/95 px-3 py-1.5 text-[10px] font-bold tracking-[0.14em] text-jj-accent uppercase shadow-sm">
+          <span className="absolute left-4 top-4 z-10 rounded-full bg-white/95 px-3 py-1.5 text-[10px] font-bold tracking-[0.14em] text-jj-gold uppercase shadow-sm">
             {product.badge}
           </span>
         )}
@@ -50,27 +50,9 @@ export default function ProductCard({
         <div className="flex items-start justify-between gap-2 sm:gap-3">
           <h3 className="min-w-0 font-serif text-lg font-semibold leading-tight text-jj-forest sm:text-xl">{product.name.replace("JJ Haircare ", "")}</h3>
           {product.price && (
-            <span className="shrink-0 pt-0.5 font-sans text-sm font-semibold text-jj-accent sm:text-base">
+            <span className="shrink-0 pt-0.5 font-sans text-sm font-semibold text-jj-gold sm:text-base">
               {product.price}
             </span>
-          )}
-        </div>
-
-        {/* Rating */}
-        <div className="mt-2 flex min-h-5 items-center gap-1.5 text-sm">
-          {product.rating != null && (
-            <>
-              <span className="text-jj-accent" aria-hidden>
-                ★
-              </span>
-              <span className="font-medium text-jj-charcoal">{product.rating.toFixed(1)}</span>
-              {product.reviewCount != null && (
-                <span className="text-jj-charcoal/50">({product.reviewCount})</span>
-              )}
-              <span className="sr-only">
-                Rated {product.rating} out of 5{product.reviewCount != null ? ` from ${product.reviewCount} reviews` : ""}
-              </span>
-            </>
           )}
         </div>
 

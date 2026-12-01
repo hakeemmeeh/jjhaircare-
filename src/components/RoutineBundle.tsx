@@ -31,7 +31,7 @@ export default function RoutineBundle() {
         <div className="text-center mb-12 md:mb-16">
           <p className="eyebrow mb-4">The signature routine</p>
           <h2 id="routine-heading" className="font-serif text-4xl md:text-5xl lg:text-6xl text-jj-forest leading-[1.1] mb-5 text-balance">
-            Complete your <span className="text-jj-accent">routine.</span>
+            Complete your <span className="text-jj-gold">routine.</span>
           </h2>
           <p className="text-jj-charcoal/70 max-w-xl mx-auto text-lg font-light leading-relaxed">
             Oil, butter and mist — the three-step ritual for hydrated, stronger, shinier hair. Buy together and save {Math.round(BUNDLE_DISCOUNT * 100)}%.
@@ -57,7 +57,7 @@ export default function RoutineBundle() {
                 </div>
                 <div className="p-5">
                   <h3 className="font-sans text-lg font-semibold text-jj-forest">{p.name.replace("JJ Haircare ", "")}</h3>
-                  <p className="mt-1 text-sm text-jj-accent font-medium">{p.price}</p>
+                  <p className="mt-1 text-sm text-jj-gold font-medium">{p.price}</p>
                 </div>
               </Link>
             )

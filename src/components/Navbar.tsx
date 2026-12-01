@@ -78,7 +78,8 @@ export default function Navbar() {
     <>
       <header
         className={clsx(
-          "fixed top-0 left-0 right-0 z-50 transition-all duration-500",
+          "fixed top-0 left-0 right-0 transition-all duration-500",
+          mobileMenuOpen ? "z-[110]" : "z-50",
           isSolid
             ? "bg-jj-forest/95 backdrop-blur-md py-4 shadow-lg"
             : "bg-transparent py-6"
@@ -107,7 +108,7 @@ export default function Navbar() {
                     href={link.href}
                     className={clsx(
                       "text-xs xl:text-sm uppercase tracking-wider xl:tracking-widest whitespace-nowrap transition-colors",
-                      isSolid ? "text-jj-paper/80 hover:text-jj-accent" : "text-jj-forest/80 hover:text-jj-forest"
+                      isSolid ? "text-jj-paper/80 hover:text-jj-paper" : "text-jj-forest/80 hover:text-jj-forest"
                     )}
                   >
                     {link.name}
@@ -148,7 +149,10 @@ export default function Navbar() {
         aria-label="Mobile navigation"
         aria-hidden={!mobileMenuOpen}
         inert={!mobileMenuOpen}
-        className="fixed inset-0 z-[55] bg-paper flex flex-col justify-center items-center"
+        className={clsx(
+          "fixed inset-0 bg-paper flex flex-col justify-center items-center",
+          mobileMenuOpen ? "z-[100]" : "z-[55]"
+        )}
         style={{
           clipPath: mobileMenuOpen
             ? "circle(150% at calc(100% - 2.5rem) 2.5rem)"
@@ -171,7 +175,7 @@ export default function Navbar() {
               <Link
                 href={link.href}
                 onClick={() => setMobileMenuOpen(false)}
-                className="font-serif text-4xl md:text-5xl text-jj-forest hover:text-jj-accent transition-colors block"
+                className="font-serif text-4xl md:text-5xl text-jj-forest hover:text-jj-gold transition-colors block"
               >
                 {link.name}
               </Link>

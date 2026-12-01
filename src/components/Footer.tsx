@@ -13,7 +13,7 @@ function TikTokIcon({ className }: { className?: string }) {
 
 export default function Footer() {
   return (
-    <footer className="bg-jj-forest text-jj-paper pt-16 lg:pt-24 pb-8">
+    <footer className="bg-jj-forest text-jj-paper pt-16 lg:pt-24 pb-24">
       <div className="container mx-auto px-6 md:px-12">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12 lg:gap-16 mb-16 lg:mb-20">
 
@@ -31,10 +31,10 @@ export default function Footer() {
               Natural hair care, made in Nairobi.
             </p>
             <div className="flex gap-4">
-              <a href={SOCIALS.instagram} target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram" className="w-10 h-10 rounded-full border border-jj-paper/20 flex items-center justify-center hover:border-jj-accent hover:text-jj-accent transition-colors cursor-pointer">
+              <a href={SOCIALS.instagram} target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram" className="w-10 h-10 rounded-full border border-jj-paper/20 flex items-center justify-center hover:border-jj-gold hover:text-jj-gold transition-colors cursor-pointer">
                 <Instagram className="w-4 h-4" />
               </a>
-              <a href={SOCIALS.tiktok} target="_blank" rel="noopener noreferrer" aria-label="Follow us on TikTok" className="w-10 h-10 rounded-full border border-jj-paper/20 flex items-center justify-center hover:border-jj-accent hover:text-jj-accent transition-colors cursor-pointer">
+              <a href={SOCIALS.tiktok} target="_blank" rel="noopener noreferrer" aria-label="Follow us on TikTok" className="w-10 h-10 rounded-full border border-jj-paper/20 flex items-center justify-center hover:border-jj-gold hover:text-jj-gold transition-colors cursor-pointer">
                 <TikTokIcon className="w-4 h-4" />
               </a>
             </div>
@@ -44,12 +44,12 @@ export default function Footer() {
           <div>
             <h2 className="font-serif text-xl mb-6 text-jj-paper">Explore</h2>
             <ul className="space-y-4 text-jj-paper/70 font-light">
-              <li><Link href="/" className="inline-block py-2 hover:text-jj-accent transition-colors">Home</Link></li>
-              <li><Link href="/about" className="inline-block py-2 hover:text-jj-accent transition-colors">About Us</Link></li>
-              <li><Link href="/journal" className="inline-block py-2 hover:text-jj-accent transition-colors">Journal</Link></li>
-              <li><Link href="/products" className="inline-block py-2 hover:text-jj-accent transition-colors">Shop</Link></li>
-              <li><Link href="/testimonials" className="inline-block py-2 hover:text-jj-accent transition-colors">Testimonials</Link></li>
-              <li><Link href="/contact" className="inline-block py-2 hover:text-jj-accent transition-colors">Contact</Link></li>
+              <li><Link href="/" className="inline-block py-2 hover:text-jj-gold transition-colors">Home</Link></li>
+              <li><Link href="/about" className="inline-block py-2 hover:text-jj-gold transition-colors">About Us</Link></li>
+              <li><Link href="/journal" className="inline-block py-2 hover:text-jj-gold transition-colors">Journal</Link></li>
+              <li><Link href="/products" className="inline-block py-2 hover:text-jj-gold transition-colors">Shop</Link></li>
+              <li><Link href="/testimonials" className="inline-block py-2 hover:text-jj-gold transition-colors">Testimonials</Link></li>
+              <li><Link href="/contact" className="inline-block py-2 hover:text-jj-gold transition-colors">Contact</Link></li>
             </ul>
           </div>
 
@@ -57,10 +57,10 @@ export default function Footer() {
           <div>
             <h2 className="font-serif text-xl mb-6 text-jj-paper">Support</h2>
             <ul className="space-y-4 text-jj-paper/70 font-light">
-              <li><Link href="/faq" className="inline-block py-2 hover:text-jj-accent transition-colors">FAQ</Link></li>
-              <li><Link href="/shipping" className="inline-block py-2 hover:text-jj-accent transition-colors">Delivery</Link></li>
-              <li><Link href="/returns" className="inline-block py-2 hover:text-jj-accent transition-colors">Returns & Exchanges</Link></li>
-              <li><Link href="/contact" className="inline-block py-2 hover:text-jj-accent transition-colors">Wholesale</Link></li>
+              <li><Link href="/faq" className="inline-block py-2 hover:text-jj-gold transition-colors">FAQ</Link></li>
+              <li><Link href="/shipping" className="inline-block py-2 hover:text-jj-gold transition-colors">Delivery</Link></li>
+              <li><Link href="/returns" className="inline-block py-2 hover:text-jj-gold transition-colors">Returns & Exchanges</Link></li>
+              <li><Link href="/contact" className="inline-block py-2 hover:text-jj-gold transition-colors">Wholesale</Link></li>
             </ul>
           </div>
 

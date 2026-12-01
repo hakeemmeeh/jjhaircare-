@@ -154,16 +154,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
               </div>
 
               <h1 className="font-serif text-4xl md:text-6xl text-jj-black mb-2 leading-tight">{product.name}</h1>
-              {product.rating != null && (
-                <div className="flex items-center gap-2 mb-3 text-sm">
-                  <span className="text-jj-gold" aria-hidden>★</span>
-                  <span className="font-medium text-jj-black">{product.rating.toFixed(1)}</span>
-                  {product.reviewCount != null && <span className="text-jj-charcoal/60">({product.reviewCount} reviews)</span>}
-                  <span className="sr-only">Rated {product.rating} out of 5{product.reviewCount != null ? ` from ${product.reviewCount} reviews` : ""}</span>
-                </div>
-              )}
               <p className="text-xl md:text-2xl text-jj-olive font-medium mb-2">{product.price ?? "Message us for price"}</p>
-              <p className="text-sm font-mono text-jj-gold uppercase tracking-widest mb-8">{product.size}</p>
+              {product.size && (
+                <p className="text-sm font-mono text-jj-gold uppercase tracking-widest mb-8">{product.size}</p>
+              )}
               
               <p className="text-lg text-jj-charcoal/80 font-light leading-relaxed mb-4">
                 {product.description}

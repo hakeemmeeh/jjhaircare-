@@ -52,7 +52,7 @@ export default function SocialStrip() {
           <div>
             <p className="eyebrow mb-3">Follow along</p>
             <h2 id="social-heading" className="font-serif text-3xl md:text-4xl text-jj-forest leading-[1.1] text-balance">
-              Find us on <span className="text-jj-accent">Instagram and TikTok</span>
+              Find us on <span className="text-jj-gold">Instagram and TikTok</span>
             </h2>
             <p className="mt-4 max-w-xl text-jj-charcoal/70 font-light leading-relaxed">
               Follow JJ Haircare for how-to videos, routines and new arrivals from Nairobi.
@@ -90,10 +90,10 @@ export default function SocialStrip() {
                   aria-label={`${label}: ${text} Watch on TikTok`}
                   className={`group relative flex min-h-[190px] h-full flex-col overflow-hidden rounded-2xl border border-jj-forest/10 p-5 text-jj-forest shadow-[0_14px_34px_-16px_rgba(24,60,50,0.32)] transition-all duration-300 ease-out hover:-translate-y-2 hover:border-jj-accent/50 hover:shadow-[0_40px_70px_-24px_rgba(24,60,50,0.45)] sm:min-h-[205px] sm:p-6 ${tone}`}
                 >
-                  <span aria-hidden="true" className="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-jj-accent/15 text-jj-accent ring-1 ring-jj-accent/25"><Headphones className="h-4 w-4" /></span>
+                  <span aria-hidden="true" className="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-jj-accent/15 text-jj-gold ring-1 ring-jj-accent/25"><Headphones className="h-4 w-4" /></span>
                   <span aria-hidden="true" className="font-serif text-xl leading-tight sm:text-2xl">{label}</span>
                   <span aria-hidden="true" className="mt-2 text-sm leading-relaxed text-jj-charcoal/65">{text}</span>
-                  <span aria-hidden="true" className="mt-auto inline-flex items-center gap-2 pt-4 text-[10px] font-semibold uppercase tracking-[0.14em] text-jj-accent">Watch on TikTok <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" /></span>
+                  <span aria-hidden="true" className="mt-auto inline-flex items-center gap-2 pt-4 text-[10px] font-semibold uppercase tracking-[0.14em] text-jj-gold">Watch on TikTok <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" /></span>
                   <span aria-hidden="true" className="pointer-events-none absolute bottom-4 right-4 flex h-10 w-10 scale-75 items-center justify-center rounded-full bg-jj-accent text-jj-forest opacity-0 shadow-md transition-all duration-300 group-hover:scale-100 group-hover:opacity-100 group-focus-visible:scale-100 group-focus-visible:opacity-100 motion-reduce:transition-none max-lg:scale-100 max-lg:opacity-100"><Play className="ml-0.5 h-4 w-4 fill-current" /></span>
                 </a>
               </li>

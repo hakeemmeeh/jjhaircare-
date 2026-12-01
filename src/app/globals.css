@@ -4,11 +4,11 @@
   /* Legacy tokens remapped to the premium botanical palette so every page
      inherits forest / ivory / gold without per-file edits. */
   --color-jj-black: #183C32; /* dark sections + headings -> forest */
-  --color-jj-nude: #C4943D; /* accent -> antique gold */
+  --color-jj-nude: #76520D; /* accessible gold for text */
   --color-jj-nude-pink: #D4B5A0;
   --color-jj-sand: #CEAD8A;
   --color-jj-rose: #C9A99B;
-  --color-jj-gold: #C4943D; /* accents -> antique gold */
+  --color-jj-gold: #76520D; /* accessible gold for text */
   --color-jj-ivory: #F3F0E7; /* light surfaces -> warm ivory */
   --color-jj-charcoal: #1A1A1A;
   --color-jj-olive: #2E5147; /* deep muted green */
@@ -96,12 +96,15 @@ body {
   .jj-marquee-track { animation: none; }
 }
 
-/* Accent colours are deepened for text on light backgrounds (WCAG AA). On dark surfaces the
-   original lighter shades are restored so they stay readable there. */
+/* Use a lighter gold for text on dark surfaces. */
 .bg-jj-black *,
 .bg-jj-charcoal *,
 footer *,
 [class*="bg-jj-black"] *,
+.bg-jj-forest,
+.bg-jj-forest *,
+.bg-jj-forest-soft,
+.bg-jj-forest-soft *,
 [class*="26301F"] * {
   --color-jj-nude: #D8B15A;
   --color-jj-gold: #D8B15A;

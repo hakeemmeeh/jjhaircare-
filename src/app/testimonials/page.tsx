@@ -7,9 +7,9 @@ import SocialStrip from "@/components/SocialStrip";
 import { whatsappOrderUrl } from "@/data/site-config";
 
 export const metadata = pageMeta({
-  title: "Real Results on Real Hair",
+  title: "JJ Haircare on TikTok & Instagram",
   description:
-    "See JJ Haircare on real hair. Follow our community on TikTok and Instagram for results, routines and new arrivals from Nairobi.",
+    "Watch JJ Haircare's own how-to videos, hair-care tips, routines and behind-the-brand posts from Nairobi.",
   path: "/testimonials",
 });
 
@@ -26,12 +26,12 @@ export default function TestimonialsPage() {
       <div className="pt-28 md:pt-32 flex-1">
         <div className="px-6 md:px-12 pb-14 md:pb-20">
           <div className="mx-auto max-w-6xl">
-            <p className="font-mono text-xs uppercase tracking-widest text-jj-gold mb-4">Real results</p>
+            <p className="font-mono text-xs uppercase tracking-widest text-jj-gold mb-4">From the brand</p>
             <h1 className="font-serif text-4xl md:text-6xl text-jj-black leading-tight mb-6">
-              JJ Haircare <span className="text-jj-olive">Customer Stories</span>
+              JJ Haircare <span className="text-jj-olive">on social media</span>
             </h1>
             <p className="text-lg md:text-xl text-jj-charcoal/80 font-light leading-relaxed max-w-2xl">
-              Our customers share their routines and results on TikTok and Instagram. Have a look, then share yours.
+              Browse our own how-to videos, hair-care tips, routines and behind-the-brand posts. These are JJ Haircare posts, not customer testimonials.
             </p>
           </div>
         </div>

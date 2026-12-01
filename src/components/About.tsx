@@ -12,7 +12,7 @@ const rows = [
   {
     eyebrow: "Rooted in nature",
     title: "Simple, plant-based ingredients",
-    text: "Hibiscus, moringa, neem, honey and herbal oils — every formula starts with ingredients from nature, chosen to nourish your scalp and strands without the fuss.",
+    text: "Hibiscus, moringa, Qasil, honey, flaxseed and herbal oils — our formulas start with ingredients chosen to nourish your scalp and strands without the fuss.",
     image: "/images/hibiscus-hair-butter-v2.jpg",
     alt: "Hibiscus Hair Butter with fresh hibiscus flower",
     aspect: "aspect-[3/2]",

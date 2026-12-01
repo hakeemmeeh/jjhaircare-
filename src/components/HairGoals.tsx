@@ -47,7 +47,7 @@ export default function HairGoals() {
               id="hair-goals-heading"
               className="font-serif text-4xl md:text-5xl lg:text-6xl text-jj-forest leading-[1.1] text-balance"
             >
-              Find what your hair <span className="text-jj-accent">needs today.</span>
+              Find what your hair <span className="text-jj-gold">needs today.</span>
             </h2>
           </div>
           <p className="text-jj-charcoal/70 max-w-md text-base md:text-lg font-light leading-relaxed">
@@ -65,7 +65,7 @@ export default function HairGoals() {
                 className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-jj-forest/10 bg-white p-6 shadow-[0_12px_30px_-14px_rgba(24,60,50,0.30)] hover:-translate-y-2 hover:border-jj-accent/50 hover:shadow-[0_40px_70px_-24px_rgba(24,60,50,0.45)] transition-all duration-300 ease-out"
               >
                 <span aria-hidden="true" className="pointer-events-none absolute inset-x-0 top-0 h-1 origin-left scale-x-0 bg-jj-accent transition-transform duration-300 group-hover:scale-x-100" />
-                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-jj-accent/12 text-jj-accent ring-1 ring-jj-accent/25 transition-all duration-300 group-hover:scale-110 group-hover:bg-jj-forest group-hover:text-jj-accent group-hover:shadow-[0_8px_20px_-6px_rgba(196,148,61,0.5)]">
+                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-jj-accent/12 text-jj-gold ring-1 ring-jj-accent/25 transition-all duration-300 group-hover:scale-110 group-hover:bg-jj-forest group-hover:text-jj-paper group-hover:shadow-[0_8px_20px_-6px_rgba(196,148,61,0.5)]">
                   <Icon className="h-6 w-6" aria-hidden="true" />
                 </span>
                 <h3 className="mt-5 font-sans text-lg font-semibold text-jj-forest leading-tight">
@@ -74,7 +74,7 @@ export default function HairGoals() {
                 <p className="mt-2 text-sm text-jj-charcoal/70 leading-relaxed">
                   {goal.line}
                 </p>
-                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-jj-forest group-hover:text-jj-accent transition-colors">
+                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-jj-forest group-hover:text-jj-gold transition-colors">
                   Shop {goal.product}
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>

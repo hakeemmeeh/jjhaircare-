@@ -6,7 +6,7 @@ export type Product = {
   description: string;
   /** Shown as-is. Leave unset to show "Message us for price". */
   price?: string;
-  size: string;
+  size?: string;
   image: string;
   /** Additional photos for the product gallery. */
   gallery?: string[];
@@ -20,10 +20,6 @@ export type Product = {
   hoverImage?: string;
   /** Corner badge, e.g. "Best seller", "New". */
   badge?: string;
-  /** Average rating out of 5. */
-  rating?: number;
-  /** Number of ratings behind `rating`. */
-  reviewCount?: number;
   /** Key benefits shown as a checklist. */
   benefits: string[];
   /** Ingredients description. */
@@ -48,8 +44,6 @@ export const PRODUCTS: Product[] = [
     imageAspect: "aspect-square",
     hoverImage: "/images/herbal-oil-face-v5.jpg",
     badge: "Best seller",
-    rating: 4.9,
-    reviewCount: 214,
     benefits: ["Nourishes hair", "Strengthens hair", "Promotes hair growth", "Reduces hair breakage"],
     ingredients: "A blend of natural herbal oils — including coconut, sunflower and castor oil — infused with herbs known to nourish the scalp and strengthen strands. 100% natural, no mineral oil or parabens. The full ingredient list is printed on the bottle.",
     howToUse: "Pour a small amount into your palm and work it through your scalp and hair.",
@@ -59,7 +53,7 @@ export const PRODUCTS: Product[] = [
     name: "JJ Haircare Scalp Detox Mask",
     slug: "scalp-detox-mask",
     tagline: "Detoxify. Hydrate. Repair.",
-    description: "A scalp detox mask infused with honey and neem that cleanses build-up, hydrates and helps repair — for a healthier scalp and stronger hair.",
+    description: "A scalp detox mask featuring Qasil, flaxseed, honey, rice protein and vitamin B5 to cleanse build-up and hydrate the scalp and hair.",
     price: "KES 1,500",
     size: "100ml scalp mask",
     image: "/images/scalp-detox-studio.png",
@@ -68,10 +62,8 @@ export const PRODUCTS: Product[] = [
     imageAspect: "aspect-square",
     hoverImage: "/images/scalp-detox-for-you-v5.jpg",
     badge: "New",
-    rating: 4.8,
-    reviewCount: 156,
-    benefits: ["Detoxifies the scalp", "Removes build-up", "Hydrates", "Helps repair dry, stressed hair", "Infused with honey and neem"],
-    ingredients: "Honey and neem infused with natural clays and botanical extracts that draw out impurities, soothe the scalp and hydrate. No sulphates or synthetic fragrances. The full ingredient list is printed on the tube.",
+    benefits: ["Detoxifies the scalp", "Removes build-up", "Hydrates", "Helps repair dry, stressed hair", "Features Qasil, flaxseed, honey, rice protein and vitamin B5"],
+    ingredients: "Featured ingredients include Qasil, flaxseed, honey, rice protein and vitamin B5. Refer to the tube for the full ingredient list.",
     howToUse: "1. Apply to clean scalp and hair\n2. Massage gently and leave for 20–30 minutes\n3. Rinse thoroughly with lukewarm water\n4. Use 1–2 times a week for best results",
     hairTypes: "Good for all hair types, especially those with product build-up, dry or itchy scalp, or flakiness. Safe for colour-treated hair.",
   },
@@ -81,7 +73,6 @@ export const PRODUCTS: Product[] = [
     tagline: "Deep Nourishment. Lasting Shine.",
     description: "A rich, creamy hair butter made with hibiscus extract, shea butter, aloe vera and natural oils for deep moisture, natural shine and stronger hair.",
     price: "KES 1,500",
-    size: "Hair butter",
     image: "/images/hibiscus-hair-butter-glow.png",
     ogImage: "/images/og-hibiscus-hair-butter.jpg",
     gallery: ["/images/hibiscus-hair-butter-showcase.png", "/images/hibiscus-hair-butter-v2.jpg", "/images/hibiscus-hair-butter-card-v2.jpg"],
@@ -89,8 +80,6 @@ export const PRODUCTS: Product[] = [
     imageFit: "contain",
     hoverImage: "/images/hibiscus-hair-butter-showcase.png",
     badge: "Best seller",
-    rating: 4.9,
-    reviewCount: 189,
     benefits: ["Deep moisturization", "Adds natural shine", "Reduces breakage", "Strengthens hair"],
     ingredients: "Hibiscus extract, shea butter, aloe vera and natural oils — 100% natural ingredients. Hibiscus is rich in amino acids and antioxidants that strengthen hair and add shine. The full list is printed on the jar.",
     howToUse: "Warm a small amount between your palms and work it through your hair, focusing on the lengths and ends.",
@@ -102,14 +91,11 @@ export const PRODUCTS: Product[] = [
     tagline: "Nourish. Strengthen. Grow.",
     description: "A rich, creamy hair butter made with moringa and 100% natural ingredients. It deeply moisturises dry hair, strengthens strands and supports healthy-looking growth, leaving hair soft, nourished and easy to manage.",
     price: "KES 1,500",
-    size: "Hair butter",
     image: "/images/moringa-hair-butter-mint-luxe.png",
     ogImage: "/images/og-moringa-hair-butter.jpg",
     gallery: ["/images/moringa-hair-butter-showcase.png", "/images/moringa-hair-butter-v2.jpg"],
     imageAspect: "aspect-square",
     hoverImage: "/images/moringa-hair-butter-showcase.png",
-    rating: 4.7,
-    reviewCount: 132,
     benefits: ["Deeply moisturises", "Strengthens hair", "Promotes hair growth", "Leaves hair soft and manageable", "Rich, creamy texture"],
     ingredients: "Moringa oil, shea butter and natural oils — 100% natural. Moringa is rich in vitamins A and E, zinc and silica, which nourish the scalp and support healthy hair growth. The full list is printed on the jar.",
     howToUse: "1. Start with clean hair, damp or dry\n2. Warm a small amount between your palms\n3. Work it through your lengths and ends, section by section\n4. Style as usual — a little goes a long way",
@@ -121,15 +107,12 @@ export const PRODUCTS: Product[] = [
     tagline: "Refresh. Nourish. Shine.",
     description: "A lightweight everyday mist that refreshes your hair, adds natural shine and helps tame frizz — hair care, all day. Perfect for a quick refresh between wash days.",
     price: "KES 1,500",
-    size: "Hair mist",
     image: "/images/hair-mist-mint-ad.png",
     ogImage: "/images/og-hair-mist.jpg",
     gallery: ["/images/hair-mist-amber-ad.png", "/images/hair-mist-sq-v6.jpg"],
     imageAspect: "aspect-square",
     hoverImage: "/images/hair-mist-amber-ad.png",
     badge: "New",
-    rating: 4.8,
-    reviewCount: 98,
     benefits: ["Nourishes hair", "Adds natural shine", "Reduces frizz", "Strengthens hair", "Refreshes hair through the day"],
     ingredients: "A lightweight blend of floral waters, aloe vera juice and natural oils in a sprayable formula. No silicones or drying alcohols. The full ingredient list is printed on the bottle.",
     howToUse: "1. Hold the bottle about 15–20 cm from your hair\n2. Mist evenly over damp or dry hair\n3. Smooth through with your hands or a brush\n4. Reapply through the day whenever hair needs a refresh",
