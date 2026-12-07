@@ -207,12 +207,12 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                 href={whatsappOrderUrl(`Hi JJ Haircare, I'd like to order the ${product.name.replace("JJ Haircare ", "")}.`)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex w-full md:w-auto items-center justify-center gap-2.5 rounded-full bg-jj-black hover:bg-jj-olive text-white font-medium px-10 py-5 uppercase tracking-widest text-sm transition-colors duration-300 shadow-lg"
+                className="hidden lg:inline-flex w-full lg:w-auto items-center justify-center gap-2.5 rounded-full bg-jj-black hover:bg-jj-olive text-white font-medium px-10 py-5 uppercase tracking-widest text-sm transition-colors duration-300 shadow-lg"
               >
                 <MessageCircle className="h-5 w-5" aria-hidden="true" />
                 Order on WhatsApp{product.price ? ` — ${product.price}` : ""}
               </a>
-              <p className="mt-3 text-sm text-jj-charcoal/70">
+              <p className="mt-3 hidden text-sm text-jj-charcoal/70 lg:block">
                 WhatsApp opens with your order message ready. Review it and tap Send to place your order.
               </p>
 
