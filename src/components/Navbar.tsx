@@ -120,7 +120,7 @@ export default function Navbar() {
               <Link href="/products" className={clsx(
                 "font-medium px-5 xl:px-7 py-2.5 rounded-full tracking-wider text-xs xl:text-sm transition-all cursor-pointer block whitespace-nowrap",
                 isSolid
-                  ? "bg-jj-accent hover:bg-[#d0a24a] text-jj-forest"
+                  ? "bg-jj-accent hover:bg-[#d0a24a] text-jj-charcoal"
                   : "bg-jj-forest hover:bg-jj-forest-soft text-jj-paper"
               )}>
                 Shop Now

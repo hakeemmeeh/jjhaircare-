@@ -71,7 +71,7 @@ export default function RoutineBundle() {
               <div className="flex flex-wrap items-baseline gap-x-3 gap-y-2">
                 <span className="font-serif text-3xl md:text-4xl text-jj-forest">{bundlePrice.toLocaleString()} KES</span>
                 <span className="text-jj-charcoal/45 line-through">{individualTotal.toLocaleString()} KES</span>
-                <span className="rounded-full bg-jj-accent text-jj-forest px-3 py-1 text-xs font-bold">Save {savings.toLocaleString()} KES</span>
+                <span className="rounded-full bg-jj-accent text-jj-charcoal px-3 py-1 text-xs font-bold">Save {savings.toLocaleString()} KES</span>
               </div>
             </div>
             <a

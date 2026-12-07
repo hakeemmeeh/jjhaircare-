@@ -74,7 +74,7 @@ export default function Footer() {
               href={whatsappOrderUrl("Hi JJ Haircare, please add me to your updates.")}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-jj-accent hover:bg-[#d0a24a] text-jj-forest font-medium py-4 px-8 rounded-full text-sm tracking-[0.08em] transition-colors"
+              className="inline-block bg-jj-accent hover:bg-[#d0a24a] text-jj-charcoal font-medium py-4 px-8 rounded-full text-sm tracking-[0.08em] transition-colors"
             >
               Join on WhatsApp
             </a>
