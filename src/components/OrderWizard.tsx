@@ -47,13 +47,19 @@ const iconWrap = (on: boolean) =>
 const legendCls = "font-serif text-2xl md:text-3xl text-jj-black mb-2";
 const subCls = "text-jj-charcoal/70 mb-6";
 
+type OrderWizardProps = {
+  initialProductSlugs?: string[];
+};
+
 /** Step-by-step order / enquiry form. Builds one complete WhatsApp message at the end. */
-export default function OrderWizard() {
+export default function OrderWizard({ initialProductSlugs = [] }: OrderWizardProps) {
   const [step, setStep] = useState(0);
   const [direction, setDirection] = useState(1);
   const reduceMotion = useReducedMotion();
   const [intent, setIntent] = useState<Intent | null>(null);
-  const [qty, setQty] = useState<Record<string, number>>({});
+  const [qty, setQty] = useState<Record<string, number>>(() =>
+    Object.fromEntries(initialProductSlugs.map((slug) => [slug, 1])),
+  );
   const [area, setArea] = useState<Area | null>(null);
   const [place, setPlace] = useState("");
   const [name, setName] = useState("");

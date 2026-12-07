@@ -160,9 +160,19 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             <div className="w-full lg:w-1/2 lg:py-10">
               <nav aria-label="Breadcrumb" className="mb-5 text-sm text-jj-charcoal/70">
                 <ol className="flex flex-wrap items-center gap-2">
-                  <li><Link href="/" className="inline-block py-1 hover:text-jj-black">Home</Link></li>
+                  <li><Link
+                    href="/"
+                    className="inline-flex min-h-11 items-center rounded-sm underline-offset-4 hover:text-jj-black hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest"
+                  >
+                    Home
+                  </Link></li>
                   <li aria-hidden="true">/</li>
-                  <li><Link href="/products" className="inline-block py-1 hover:text-jj-black">Products</Link></li>
+                  <li><Link
+                    href="/products"
+                    className="inline-flex min-h-11 items-center rounded-sm underline-offset-4 hover:text-jj-black hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest"
+                  >
+                    Products
+                  </Link></li>
                   <li aria-hidden="true">/</li>
                   <li aria-current="page" className="text-jj-black">{product.name.replace("JJ Haircare ", "")}</li>
                 </ol>
