@@ -197,8 +197,9 @@ export default function Hero() {
                   alt={active.alt}
                   fill
                   className="object-cover"
-                  priority={showcaseIndex === 0}
-                  sizes="(min-width: 1536px) 720px, (min-width: 1280px) 560px, (min-width: 1024px) 460px, (min-width: 640px) 400px, 340px"
+                  preload={showcaseIndex === 0}
+                  fetchPriority={showcaseIndex === 0 ? "high" : "auto"}
+                  sizes="(min-width: 1536px) 720px, (min-width: 1280px) 560px, (min-width: 1024px) 460px, (min-width: 768px) 400px, (min-width: 640px) 340px, 260px"
                 />
               </div>
             </Link>
