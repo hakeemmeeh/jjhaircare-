@@ -68,6 +68,17 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       '@type': 'Brand',
       name: 'JJ Haircare',
     },
+    ...(product.aggregateRating
+      ? {
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: product.aggregateRating.ratingValue,
+            bestRating: 5,
+            worstRating: 1,
+            reviewCount: product.aggregateRating.reviewCount,
+          },
+        }
+      : {}),
     ...(product.price
       ? {
           offers: {
@@ -77,6 +88,14 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             price: product.price.replace(/[^0-9.]/g, ''),
             availability: 'https://schema.org/InStock',
             itemCondition: 'https://schema.org/NewCondition',
+            hasMerchantReturnPolicy: {
+              '@type': 'MerchantReturnPolicy',
+              applicableCountry: 'KE',
+              returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+              merchantReturnDays: 30,
+              returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility',
+              url: `${SITE_URL}/returns`,
+            },
             shippingDetails: {
               '@type': 'OfferShippingDetails',
               shippingDestination: [

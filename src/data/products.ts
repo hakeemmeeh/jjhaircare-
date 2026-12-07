@@ -28,6 +28,11 @@ export type Product = {
   howToUse: string;
   /** Who the product is good for. */
   hairTypes: string;
+  /** Optional verified aggregate rating; omit unless sourced from real customer reviews. */
+  aggregateRating?: {
+    ratingValue: number;
+    reviewCount: number;
+  };
 };
 
 export const PRODUCTS: Product[] = [
