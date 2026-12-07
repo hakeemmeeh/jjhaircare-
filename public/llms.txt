@@ -1,0 +1,34 @@
+# JJ Haircare
+
+> JJ Haircare is a natural hair care brand based in Nairobi, Kenya. The website provides product information, hair-care guidance, and ways to contact the business or place an order.
+
+## Main pages
+
+- [Home](https://www.jjhaircare.com/): Brand overview and product collection.
+- [Products](https://www.jjhaircare.com/products): Browse the hair-care range.
+- [About JJ Haircare](https://www.jjhaircare.com/about): Brand and business information.
+- [Contact](https://www.jjhaircare.com/contact): Contact and order enquiries.
+- [Frequently asked questions](https://www.jjhaircare.com/faq): Product, ordering, delivery, and returns information.
+- [Shipping and delivery](https://www.jjhaircare.com/shipping): Delivery information.
+- [Returns](https://www.jjhaircare.com/returns): Returns and exchange information.
+
+## Products
+
+- [Herbal Hair Oil](https://www.jjhaircare.com/products/herbal-hair-oil)
+- [Scalp Detox Mask](https://www.jjhaircare.com/products/scalp-detox-mask)
+- [Hibiscus Hair Butter](https://www.jjhaircare.com/products/hibiscus-hair-butter)
+- [Moringa Hair Butter](https://www.jjhaircare.com/products/moringa-hair-butter)
+- [Hair Mist](https://www.jjhaircare.com/products/hair-mist)
+
+## Hair-care guides
+
+- [Does Hair Oil Moisturise Hair?](https://www.jjhaircare.com/journal/oil-and-moisture): Explains the difference between hair oil and water-based hydration.
+- [Journal](https://www.jjhaircare.com/journal): Hair-care articles and guides.
+
+## Policies and discovery
+
+- [Privacy policy](https://www.jjhaircare.com/privacy)
+- [Terms of service](https://www.jjhaircare.com/terms)
+- [XML sitemap](https://www.jjhaircare.com/sitemap.xml)
+
+For current product details, ingredients, directions, availability, and ordering information, refer to the relevant product page or contact JJ Haircare.
