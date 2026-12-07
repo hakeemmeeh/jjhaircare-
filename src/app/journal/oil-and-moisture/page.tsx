@@ -87,6 +87,20 @@ export default function OilAndMoistureArticlePage() {
                 Hair oil is one possible part of a routine. Depending on the product and your hair, it may help hair feel softer or look shinier. It is different from a water-based product, so applying oil alone is not the same as adding hydration.
               </p>
               <p className="mt-4">
+                If your hair still feels dry after applying oil, consider adding a{" "}
+                <Link href="/products/hair-mist" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                  water-based hair mist
+                </Link>{" "}
+                to your routine. A hair mist can help refresh your strands between wash days.
+              </p>
+              <p className="mt-4">
+                Although oil does not provide water-based hydration, it can still play an important role in a hair care routine. A{" "}
+                <Link href="/products/herbal-hair-oil" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                  natural herbal hair oil
+                </Link>{" "}
+                can help nourish the strands, improve softness and reduce breakage.
+              </p>
+              <p className="mt-4">
                 That is the idea behind our short video: oil can have a place in your routine, but it should not be treated as a substitute for every other kind of hair care. Your routine can be simple, and it should work for your hair rather than follow a fixed formula.
               </p>
             </section>
@@ -100,6 +114,13 @@ export default function OilAndMoistureArticlePage() {
               </p>
               <p className="mt-4">
                 If you also use hair oil, start with a small amount and follow its label directions. You do not need to use every product every day; notice how your hair responds and keep the routine comfortable and manageable.
+              </p>
+              <p className="mt-4">
+                For hair that needs richer conditioning, a creamy hair butter can complement your routine. Products containing shea butter and aloe vera can help soften dry strands and support moisture retention. Explore{" "}
+                <Link href="/products/hibiscus-hair-butter" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                  deep moisture for dry hair
+                </Link>
+                .
               </p>
             </section>
 
