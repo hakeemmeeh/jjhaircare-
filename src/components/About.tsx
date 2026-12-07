@@ -22,7 +22,10 @@ const rows = [
 
 export default function About() {
   return (
-    <section id="about" className="pt-28 pb-14 md:pt-36 md:pb-20 bg-jj-ivory">
+    <section
+      id="about"
+      className="bg-gradient-to-b from-jj-ivory via-jj-forest/[0.04] to-jj-ivory pt-28 pb-14 md:pt-36 md:pb-20"
+    >
       <div className="container mx-auto px-6 md:px-12">
         <div className="max-w-3xl mx-auto text-center mb-12 md:mb-20">
           <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl text-jj-black mb-8 leading-tight">
@@ -36,7 +39,7 @@ export default function About() {
 
         <div className="max-w-5xl mx-auto grid sm:grid-cols-3 gap-4 md:gap-6 mb-14 md:mb-28">
           {pillars.map(({ icon: Icon, title, description }) => (
-            <div key={title} className="text-center rounded-3xl bg-white/60 p-8 shadow-sm">
+            <div key={title} className="rounded-3xl border border-jj-forest/10 bg-jj-forest/[0.06] p-8 text-center shadow-sm">
               <Icon className="mx-auto mb-4 h-8 w-8 text-jj-gold" />
               <h2 className="font-serif text-xl text-jj-black mb-2">{title}</h2>
               <p className="text-sm text-jj-charcoal/80 font-light leading-relaxed">{description}</p>
@@ -46,7 +49,7 @@ export default function About() {
 
         <section
           aria-labelledby="our-beginnings-heading"
-          className="mx-auto mb-14 max-w-4xl rounded-3xl border border-jj-gold/20 bg-white/60 p-8 md:mb-28 md:p-12"
+          className="mx-auto mb-14 max-w-4xl rounded-3xl border border-jj-forest/10 bg-jj-forest/[0.05] p-8 md:mb-28 md:p-12"
         >
           <p className="mb-3 font-mono text-xs uppercase tracking-widest text-jj-gold">
             Our beginnings
