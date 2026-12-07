@@ -1,4 +1,5 @@
 import { Inter, Cormorant_Garamond } from "next/font/google";
+import Script from "next/script";
 import BackToTop from "@/components/BackToTop";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import SmoothScrollProvider from "@/components/SmoothScrollProvider";
@@ -110,6 +111,13 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${display.variable}`}>
       <body className="antialiased">
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-NXRLBVPF"
+          strategy="beforeInteractive"
+        />
+        <Script id="google-tag-init" strategy="beforeInteractive">
+          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`}
+        </Script>
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:rounded-full focus:bg-jj-black focus:text-white focus:px-6 focus:py-3 focus:text-sm focus:font-medium focus:shadow-lg"
