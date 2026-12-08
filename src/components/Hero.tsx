@@ -144,11 +144,6 @@ export default function Hero() {
 
         {/* Left: message + CTAs */}
         <div className="flex flex-col items-start text-left max-w-xl lg:max-w-none">
-          <p className="eyebrow mb-6 flex items-center gap-3">
-            <span aria-hidden="true" className="h-px w-8 bg-jj-accent/70" />
-            Herbal hair care · Nairobi
-          </p>
-
           <h1 className="font-serif text-[2.6rem] leading-[1.06] sm:text-6xl lg:text-5xl xl:text-6xl 2xl:text-7xl text-jj-forest tracking-tight mb-7 text-balance">
             Natural hair care products,{" "}
             <span className="block text-jj-gold">made in Nairobi, Kenya.</span>
