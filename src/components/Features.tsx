@@ -8,28 +8,28 @@ import { motion, useReducedMotion } from "framer-motion";
 const ingredients = [
   {
     name: "Hibiscus",
-    text: "With shea butter and aloe vera in our Hibiscus Hair Butter.",
+    text: "Our Hibiscus Hair Butter has shea butter and aloe vera.",
     href: "/products/hibiscus-hair-butter",
     product: "Hibiscus Hair Butter",
     image: "/images/hibiscus-hair-butter-ad.webp",
   },
   {
     name: "Moringa",
-    text: "The heart of our rich, creamy Moringa Hair Butter.",
+    text: "Our Moringa Hair Butter is rich and creamy.",
     href: "/products/moringa-hair-butter",
     product: "Moringa Hair Butter",
     image: "/images/moringa-hair-butter-ad.webp",
   },
   {
     name: "Qasil & flaxseed",
-    text: "Featured with honey, rice protein and vitamin B5 in our Scalp Detox Mask.",
+    text: "Our Scalp Detox Mask features Qasil, flaxseed, honey, rice protein and vitamin B5.",
     href: "/products/scalp-detox-mask",
     product: "Scalp Detox Mask",
     image: "/images/scalp-detox-studio.png",
   },
   {
     name: "Herbal oils",
-    text: "A 100% natural blend in our Herbal Hair Oil, for scalp and strands.",
+    text: "Our Herbal Hair Oil blends natural oils for the scalp and hair.",
     href: "/products/herbal-hair-oil",
     product: "Herbal Hair Oil",
     image: "/images/herbal-hair-oil-marble.png",
@@ -49,7 +49,7 @@ export default function Features() {
             Plant-based, and you can <span className="text-jj-gold">name every one.</span>
           </h2>
           <p className="text-jj-paper/70 text-lg font-light leading-relaxed max-w-xl">
-            Our formulas start with ingredients from nature. Here is what goes into each product.
+            Our products use natural ingredients. Below, see what goes into each one.
           </p>
         </div>
 

@@ -55,7 +55,7 @@ export default function SocialStrip() {
               Find us on <span className="text-jj-gold">Instagram and TikTok</span>
             </h2>
             <p className="mt-4 max-w-xl text-jj-charcoal/70 font-light leading-relaxed">
-              Follow JJ Haircare for how-to videos, routines and new arrivals from Nairobi.
+              Follow JJ Haircare for short how-to videos and hair tips. We also share routines and new products from Nairobi.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-3">

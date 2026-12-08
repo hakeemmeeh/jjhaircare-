@@ -91,7 +91,7 @@ export default function Home() {
               Not sure where to start?
             </h2>
             <p className="mt-3 max-w-xl leading-relaxed text-jj-paper/80">
-              Answer four quick questions and get product suggestions tailored to your hair and routine.
+              First, answer four quick questions. Then see which products fit your hair and routine.
             </p>
           </div>
           <Link

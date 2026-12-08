@@ -3,15 +3,15 @@ export type Faq = { question: string; answer: string };
 export const faqs: Faq[] = [
   {
     question: "What hair types are your products made for?",
-    answer: "Our products are made for natural hair. Message us on WhatsApp and we'll recommend the right routine for your hair type and goals."
+    answer: "Our products are made for natural hair. For help choosing, message us on WhatsApp. We can suggest a routine for your hair type and goals."
   },
   {
     question: "What ingredients are in your products?",
-    answer: "The full ingredient list is printed on every jar, bottle and tube. Message us on WhatsApp if you need the ingredient list before ordering or want help checking a specific ingredient."
+    answer: "Each jar, bottle and tube has a full ingredient list. If you have a question, message us on WhatsApp before you order."
   },
   {
     question: "How does delivery work?",
-    answer: "We deliver by rider within Nairobi and by parcel to other towns. Message us on WhatsApp with your location and we'll confirm the delivery cost and timing before you pay. For returns, see our Returns page."
+    answer: "We deliver by rider in Nairobi and by parcel to other towns. Send us your location on WhatsApp. Then we will confirm the cost and timing. For returns, see our Returns page."
   },
   {
     question: "Do you offer wholesale?",
