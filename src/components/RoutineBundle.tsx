@@ -34,7 +34,7 @@ export default function RoutineBundle() {
             Complete your <span className="text-jj-gold">routine.</span>
           </h2>
           <p className="text-jj-charcoal/70 max-w-xl mx-auto text-lg font-light leading-relaxed">
-            Use oil, butter and mist in three steps. They add moisture, strength and shine. Buy all three and save {Math.round(BUNDLE_DISCOUNT * 100)}%.
+            Use oil, butter and mist in three steps. Together, they add moisture, strength and shine. Plus, save {Math.round(BUNDLE_DISCOUNT * 100)}% when you buy all three.
           </p>
         </div>
 

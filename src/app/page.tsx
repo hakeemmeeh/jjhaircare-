@@ -85,7 +85,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl flex-col items-start gap-6 rounded-[1.75rem] bg-jj-forest p-7 md:flex-row md:items-center md:justify-between md:p-10">
           <div className="max-w-2xl">
             <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-jj-gold">
-              Personalized haircare
+              Find your hair routine
             </p>
             <h2 id="hair-quiz-heading" className="font-serif text-3xl leading-tight text-jj-paper md:text-4xl">
               Not sure where to start?

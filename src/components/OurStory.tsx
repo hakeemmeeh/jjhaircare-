@@ -43,7 +43,7 @@ export default function OurStory() {
                 Before we had bottles and jars, JJ Haircare was an idea. We started with shea butter and pure oils because we wanted better hair care.
               </p>
               <p className="text-lg text-jj-charcoal/75 font-light leading-relaxed">
-                Three founders began in a small Nairobi kitchen. There, we made simple, plant-based care for natural hair. We tested our formulas to balance moisture and strength.
+                Three founders began in a small Nairobi kitchen. We wanted simple hair care from plants, so we tested each mix for moisture and strength.
               </p>
             </div>
 

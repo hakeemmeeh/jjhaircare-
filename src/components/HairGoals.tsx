@@ -5,7 +5,7 @@ import { ArrowRight, Droplet, Sparkles, Sprout, Wind } from "lucide-react";
 
 const goals = [
   {
-    title: "Deep hydration",
+    title: "Moisture",
     line: "For dry strands that need moisture.",
     product: "Hibiscus Hair Butter",
     href: "/products/hibiscus-hair-butter",
@@ -20,13 +20,13 @@ const goals = [
   },
   {
     title: "Scalp balance",
-    line: "For scalp care and less product build-up.",
+    line: "For a clean scalp and less buildup.",
     product: "Scalp Detox Mask",
     href: "/products/scalp-detox-mask",
     icon: Wind,
   },
   {
-    title: "Shine & definition",
+    title: "Shine & curls",
     line: "For shine and curl shape, with a light finish.",
     product: "Hair Mist",
     href: "/products/hair-mist",

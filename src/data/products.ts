@@ -1,7 +1,7 @@
 export type Product = {
   name: string;
   slug: string;
-  /** Short marketing tagline, e.g. "Nourish. Strengthen. Grow." */
+  /** Short marketing tagline, e.g. "Nourish. Strength. Grow." */
   tagline?: string;
   description: string;
   /** Shown as-is. Leave unset to show "Message us for price". */
@@ -39,7 +39,7 @@ export const PRODUCTS: Product[] = [
   {
     name: "JJ Haircare Herbal Hair Oil",
     slug: "herbal-hair-oil",
-    tagline: "Nourish. Strengthen. Grow.",
+    tagline: "Nourish. Strength. Grow.",
     description: "A 100% natural herbal hair oil made to nourish and strengthen hair, support healthy growth and reduce breakage. Healthy hair, naturally.",
     price: "KES 1,000",
     size: "200ml",
@@ -57,7 +57,7 @@ export const PRODUCTS: Product[] = [
   {
     name: "JJ Haircare Scalp Detox Mask",
     slug: "scalp-detox-mask",
-    tagline: "Detoxify. Hydrate. Repair.",
+    tagline: "Cleanse. Moisturise. Repair.",
     description: "A scalp detox mask featuring Qasil, flaxseed, honey, rice protein and vitamin B5 to cleanse build-up and hydrate the scalp and hair.",
     price: "KES 1,500",
     size: "100ml scalp mask",
@@ -75,7 +75,7 @@ export const PRODUCTS: Product[] = [
   {
     name: "JJ Haircare Hibiscus Hair Butter",
     slug: "hibiscus-hair-butter",
-    tagline: "Deep Nourishment. Lasting Shine.",
+    tagline: "Moisture. Shine. Strength.",
     description: "A rich, creamy hair butter made with hibiscus extract, shea butter, aloe vera and natural oils for deep moisture, natural shine and stronger hair.",
     price: "KES 1,500",
     image: "/images/hibiscus-hair-butter-glow.png",
@@ -93,7 +93,7 @@ export const PRODUCTS: Product[] = [
   {
     name: "JJ Haircare Moringa Hair Butter",
     slug: "moringa-hair-butter",
-    tagline: "Nourish. Strengthen. Grow.",
+    tagline: "Nourish. Strength. Grow.",
     description: "A rich, creamy hair butter made with moringa and 100% natural ingredients. It deeply moisturises dry hair, strengthens strands and supports healthy-looking growth, leaving hair soft, nourished and easy to manage.",
     price: "KES 1,500",
     image: "/images/moringa-hair-butter-mint-luxe.png",

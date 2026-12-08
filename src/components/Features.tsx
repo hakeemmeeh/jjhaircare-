@@ -15,7 +15,7 @@ const ingredients = [
   },
   {
     name: "Moringa",
-    text: "Our Moringa Hair Butter is rich and creamy.",
+    text: "Our Moringa Hair Butter is also rich and creamy.",
     href: "/products/moringa-hair-butter",
     product: "Moringa Hair Butter",
     image: "/images/moringa-hair-butter-ad.webp",
@@ -49,7 +49,7 @@ export default function Features() {
             Plant-based, and you can <span className="text-jj-gold">name every one.</span>
           </h2>
           <p className="text-jj-paper/70 text-lg font-light leading-relaxed max-w-xl">
-            Our products use natural ingredients. Below, see what goes into each one.
+            We use natural ingredients in each product. For example, the cards below show what goes into them.
           </p>
         </div>
 
