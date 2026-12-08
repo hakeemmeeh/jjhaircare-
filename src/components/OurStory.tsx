@@ -40,10 +40,10 @@ export default function OurStory() {
 
             <div className="pl-6 border-l border-jj-accent/40 mb-8 space-y-4">
               <p className="text-lg text-jj-charcoal/75 font-light leading-relaxed">
-                Long before the bottles and jars you see today, JJ Haircare was just a collection of raw shea butter, pure oils, and a deep desire for something better.
+                Before we had bottles and jars, JJ Haircare was an idea. We started with shea butter and pure oils because we wanted better hair care.
               </p>
               <p className="text-lg text-jj-charcoal/75 font-light leading-relaxed">
-                Three founders, one tiny Nairobi kitchen, and a belief that healthy hair starts with simple, plant-based care. We hand-whipped formulations, searching for the perfect balance of moisture and strength for natural hair.
+                Three founders began in a small Nairobi kitchen. There, we made simple, plant-based care for natural hair. We tested our formulas to balance moisture and strength.
               </p>
             </div>
 

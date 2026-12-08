@@ -51,7 +51,7 @@ export default function HairGoals() {
             </h2>
           </div>
           <p className="text-jj-charcoal/70 max-w-md text-base md:text-lg font-light leading-relaxed">
-            Pick a focus — our oils, butters, masks and mists are built for everyday crown care.
+            Choose a goal first. Then explore oils, butters, masks and mists for your routine.
           </p>
         </div>
 

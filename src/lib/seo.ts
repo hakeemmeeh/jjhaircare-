@@ -1,8 +1,8 @@
 export const SITE_URL = "https://www.jjhaircare.com";
 export const SITE_NAME = "JJ Haircare";
-export const HOME_TITLE = "Natural Hair Care in Nairobi, Kenya | JJ Haircare";
+export const HOME_TITLE = "Natural haircare in Nairobi, Kenya | JJ Haircare";
 export const HOME_SHARE_DESCRIPTION =
-  "Herbal hair oil, hair butters, scalp detox mask and hair mist, made in Nairobi. Order on WhatsApp or call 0743 600 499.";
+  "Natural haircare products made in Nairobi, Kenya. Shop herbal hair oil, hair butters, Scalp Detox Mask and Hair Mist. Order on WhatsApp.";
 
 const SUFFIX = ` | ${SITE_NAME}`;
 

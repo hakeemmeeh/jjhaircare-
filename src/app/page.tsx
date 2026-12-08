@@ -18,8 +18,7 @@ import RoutineBundle from "@/components/RoutineBundle";
 
 export const metadata = {
   title: { absolute: HOME_TITLE },
-  description:
-    "Natural hair care made in Nairobi, Kenya: herbal hair oil, hair butters, scalp detox mask and hair mist. Order on WhatsApp or call 0743 600 499.",
+  description: HOME_SHARE_DESCRIPTION,
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",

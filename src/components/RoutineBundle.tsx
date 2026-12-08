@@ -34,7 +34,7 @@ export default function RoutineBundle() {
             Complete your <span className="text-jj-gold">routine.</span>
           </h2>
           <p className="text-jj-charcoal/70 max-w-xl mx-auto text-lg font-light leading-relaxed">
-            Oil, butter and mist — the three-step ritual for hydrated, stronger, shinier hair. Buy together and save {Math.round(BUNDLE_DISCOUNT * 100)}%.
+            Together, oil, butter and mist make a three-step routine for hydrated, stronger, shinier hair. Buy all three and save {Math.round(BUNDLE_DISCOUNT * 100)}%.
           </p>
         </div>
 

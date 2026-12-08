@@ -3,9 +3,9 @@ import { Bike, Package, MessageCircle } from "lucide-react";
 import { whatsappOrderUrl } from "@/data/site-config";
 
 const steps = [
-  { n: "01", title: "Message us", text: "Tell us what you'd like and where you are." },
-  { n: "02", title: "We confirm", text: "We confirm your order, delivery cost and timing." },
-  { n: "03", title: "We deliver", text: "By rider in Nairobi, by parcel to other towns." },
+  { n: "01", title: "Message us", text: "First, tell us what you'd like and where you are." },
+  { n: "02", title: "We confirm", text: "Next, we confirm your order, delivery cost and timing." },
+  { n: "03", title: "We deliver", text: "Finally, a rider delivers in Nairobi. For other towns, we send a parcel." },
 ];
 
 /** Home strip: how ordering and delivery work. */
