@@ -145,12 +145,12 @@ export default function Hero() {
         {/* Left: message + CTAs */}
         <div className="flex flex-col items-start text-left max-w-xl lg:max-w-none">
           <h1 className="font-serif text-[2.6rem] leading-[1.06] sm:text-6xl lg:text-5xl xl:text-6xl 2xl:text-7xl text-jj-forest tracking-tight mb-7 text-balance">
-            Natural haircare products,{" "}
-            <span className="block text-jj-gold">made in Nairobi, Kenya.</span>
+            Natural haircare products in Kenya,{" "}
+            <span className="block text-jj-gold">made in Nairobi.</span>
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-jj-charcoal/70 leading-relaxed max-w-md mb-9 md:mb-11">
-            Shop herbal hair oil, hair butters, a scalp mask and hair mist. Each product is made for natural, curly and coily hair.
+            Shop hair oil, butters, a scalp mask and a hair mist for natural curls and coils.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto">

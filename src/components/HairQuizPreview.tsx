@@ -220,7 +220,7 @@ export default function HairQuizPreview() {
                   Find your <span className="text-jj-olive">perfect routine</span>
                 </h1>
                 <p className="text-lg md:text-xl text-jj-charcoal/80 font-light leading-relaxed mb-10 max-w-xl mx-auto">
-                  Answer 4 quick questions. Get a personalised product routine for your hair type, porosity and goals.
+                  Answer 4 quick questions. Get a routine that fits your hair type and goals.
                 </p>
                 <button onClick={handleNext} className="inline-flex items-center justify-center gap-2.5 rounded-full bg-jj-black text-white font-medium px-10 py-5 uppercase tracking-widest text-sm hover:bg-jj-olive transition-colors shadow-lg">
                   Start quiz
@@ -257,8 +257,8 @@ export default function HairQuizPreview() {
             {/* POROSITY */}
             {step === "porosity" && (
               <div>
-                <h2 className="font-serif text-3xl md:text-4xl text-jj-black mb-2">What&apos;s your hair porosity?</h2>
-                <p className="text-jj-charcoal/70 mb-8">How does your hair absorb moisture? (Optional)</p>
+                <h2 className="font-serif text-3xl md:text-4xl text-jj-black mb-2">How does your hair take in water?</h2>
+                <p className="text-jj-charcoal/70 mb-8">Porosity means how easily hair takes in and holds water. Choose an option if you know; this question is optional.</p>
                 <div className="grid gap-3 sm:grid-cols-2">
                   {POROSITIES.map(p => {
                     const on = state.porosity === p.id;

@@ -7,7 +7,7 @@ const articles = [
     href: "/journal/hair-porosity",
     category: "Hair type",
     title: "Hair Porosity: How to Tell What Your Hair Needs",
-    excerpt: "A simple way to understand low, medium and high porosity, and adjust your routine without overcomplicating it.",
+    excerpt: "Learn how hair takes in and holds water, what low, medium and high porosity mean, and how to choose a simple routine.",
     image: "/images/about-banner-v3.jpg",
   },
   {

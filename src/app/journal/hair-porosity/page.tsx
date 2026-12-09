@@ -33,7 +33,7 @@ export default function HairPorosityArticle() {
           <p className="mb-4 text-sm font-medium uppercase tracking-wider text-jj-nude">Hair care guide · Nairobi, Kenya</p>
           <h1 className="mb-6 font-serif text-4xl leading-tight text-jj-black md:text-6xl">Hair Porosity: How to Tell What Your Hair Needs</h1>
           <p className="mb-12 text-xl leading-relaxed text-jj-charcoal/80 md:text-2xl">
-            Porosity describes how easily your hair takes in and holds moisture. It can help you choose a routine, but it is not a permanent label.
+            Hair porosity means how easily your hair takes in and holds water. It can help you choose a routine, but it does not define your hair for life.
           </p>
 
           <div className="space-y-10 text-base leading-8 text-jj-charcoal/85 md:text-lg">

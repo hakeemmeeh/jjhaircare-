@@ -113,7 +113,7 @@ export default function RootLayout({
       <body className="antialiased">
         <Script
           src="https://www.googletagmanager.com/gtm.js?id=GTM-NXRLBVPF"
-          strategy="beforeInteractive"
+          strategy="afterInteractive"
         />
         <Script id="google-tag-init" strategy="beforeInteractive">
           {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`}

@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useLenis } from "lenis/react";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
 import ProductCard from "@/components/ProductCard";
 import MagneticButton from "@/components/MagneticButton";
 import { GOAL_TO_PRODUCT_SLUG, PRODUCTS, type Product } from "@/data/products";
@@ -17,7 +16,6 @@ export { GOAL_TO_PRODUCT_SLUG, PRODUCTS };
 export default function Products() {
   const searchParams = useSearchParams();
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
-  const reduceMotion = useReducedMotion();
   const lenis = useLenis();
   const [highlightedSlug, setHighlightedSlug] = useState<string | null>(null);
   const highlightTimeoutRef = useRef<number | null>(null);
@@ -134,14 +132,10 @@ export default function Products() {
       </div>
 
       <div className="hide-scroll flex snap-x snap-mandatory scroll-pl-6 gap-4 overflow-x-auto pb-5 sm:gap-5 sm:scroll-pl-0 xl:gap-5">
-        {PRODUCTS.map((product, index) => (
-          <motion.div
+        {PRODUCTS.map((product) => (
+          <div
             key={product.name}
             id={`product-${product.slug}`}
-            initial={reduceMotion ? false : { opacity: 0, y: 18 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: reduceMotion ? 0 : 0.45, delay: reduceMotion ? 0 : index * 0.06, ease: "easeOut" }}
             className={`flex w-[min(78vw,18rem)] shrink-0 snap-start scroll-mt-28 rounded-[1.5rem] transition-[box-shadow,ring] duration-300 sm:w-[42vw] lg:w-[30vw] xl:w-[calc((100%-5rem)/5)] xl:max-w-none ${
               highlightedSlug === product.slug
                 ? "ring-2 ring-jj-gold ring-offset-2 ring-offset-jj-ivory shadow-lg"
@@ -151,7 +145,7 @@ export default function Products() {
             <div className="h-full w-full">
               <ProductCard product={product} />
             </div>
-          </motion.div>
+          </div>
         ))}
       </div>
       </div>
