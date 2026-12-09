@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type TouchEvent } from "react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -22,6 +22,8 @@ export default function Hero() {
   const bgScrollRef = useRef<HTMLDivElement>(null);
   const bgMouseRef = useRef<HTMLDivElement>(null);
   const glareRef = useRef<HTMLDivElement>(null);
+  const touchStartRef = useRef<{ x: number; y: number } | null>(null);
+  const suppressSwipeClickRef = useRef(false);
 
   // -0.5..0.5 target from the pointer, and the eased current value
   const target = useRef({ x: 0, y: 0 });
@@ -122,6 +124,23 @@ export default function Hero() {
   }, [reduceMotion]);
 
   const active = SHOWCASE[showcaseIndex];
+  const handleTouchStart = (event: TouchEvent<HTMLAnchorElement>) => {
+    const touch = event.touches[0];
+    touchStartRef.current = { x: touch.clientX, y: touch.clientY };
+  };
+  const handleTouchEnd = (event: TouchEvent<HTMLAnchorElement>) => {
+    const start = touchStartRef.current;
+    touchStartRef.current = null;
+    if (!start) return;
+
+    const touch = event.changedTouches[0];
+    const deltaX = touch.clientX - start.x;
+    const deltaY = touch.clientY - start.y;
+    if (Math.abs(deltaX) < 50 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
+
+    setShowcaseIndex((index) => (index + (deltaX < 0 ? 1 : -1) + SHOWCASE.length) % SHOWCASE.length);
+    suppressSwipeClickRef.current = true;
+  };
 
   return (
     <section className="relative md:min-h-[100dvh] w-full flex items-center justify-center overflow-hidden bg-paper">
@@ -180,7 +199,19 @@ export default function Hero() {
             {/* Glare */}
             <div ref={glareRef} className="absolute inset-0 z-20 pointer-events-none mix-blend-overlay transition-opacity duration-300" />
 
-            <Link href={active.href} className="absolute inset-0 block" aria-label={`Shop ${active.name}`}>
+            <Link
+              href={active.href}
+              className="absolute inset-0 block touch-pan-y"
+              aria-label={`Shop ${active.name}`}
+              onTouchStart={handleTouchStart}
+              onTouchEnd={handleTouchEnd}
+              onClickCapture={(event) => {
+                if (!suppressSwipeClickRef.current) return;
+                event.preventDefault();
+                event.stopPropagation();
+                suppressSwipeClickRef.current = false;
+              }}
+            >
               <div key={active.src} className={`absolute inset-0 ${reduceMotion ? "" : "jj-hero-fade"}`}>
                 <Image
                   src={active.src}
