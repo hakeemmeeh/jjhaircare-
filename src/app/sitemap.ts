@@ -5,7 +5,7 @@ import { PRODUCTS } from "@/data/products";
 
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/products", "/about", "/journal", "/journal/oil-and-moisture", "/journal/hair-porosity", "/journal/natural-haircare-kenya", "/journal/herbal-haircare-nairobi", "/testimonials", "/contact", "/faq", "/shipping", "/returns", "/privacy", "/terms"];
+  const pages = ["", "/products", "/quiz", "/about", "/journal", "/journal/oil-and-moisture", "/journal/hair-porosity", "/journal/natural-haircare-kenya", "/journal/herbal-haircare-nairobi", "/testimonials", "/contact", "/faq", "/shipping", "/returns", "/privacy", "/terms"];
   return [
     ...pages.map((path) => ({
       url: `${BASE}${path}`,
