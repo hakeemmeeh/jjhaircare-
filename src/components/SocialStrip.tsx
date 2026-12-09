@@ -93,13 +93,6 @@ export default function SocialStrip() {
               <TikTokIcon className="w-5 h-5" />
               <span><span className="sr-only">TikTok </span>@jj_herbal_haircare</span>
             </a>
-            <Link
-              href="/contact#order"
-              className="inline-flex items-center justify-center gap-2.5 rounded-full bg-jj-forest text-jj-paper font-medium px-8 py-4 min-h-[52px] tracking-[0.08em] text-sm hover:bg-jj-forest-soft transition-colors"
-            >
-              Order now
-              <ArrowRight className="w-5 h-5" aria-hidden="true" />
-            </Link>
           </div>
         </div>
       </div>

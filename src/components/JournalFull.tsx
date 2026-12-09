@@ -8,7 +8,7 @@ const articles = [
     category: "Hair type",
     title: "Hair Porosity: How to Tell What Your Hair Needs",
     excerpt: "A simple way to understand low, medium and high porosity, and adjust your routine without overcomplicating it.",
-    image: "/images/luxury-mint-green-haircare-collection.png",
+    image: "/images/about-banner-v3.jpg",
   },
   {
     href: "/journal/natural-haircare-kenya",

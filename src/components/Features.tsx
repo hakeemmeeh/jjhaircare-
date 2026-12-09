@@ -25,14 +25,14 @@ const ingredients = [
     text: "Our Scalp Detox Mask features Qasil, flaxseed, honey, rice protein and vitamin B5.",
     href: "/products/scalp-detox-mask",
     product: "Scalp Detox Mask",
-    image: "/images/scalp-detox-studio.png",
+    image: "/images/scalp-detox-sq-1-v4.jpg",
   },
   {
     name: "Herbal oils",
     text: "Our Herbal Hair Oil blends natural oils for the scalp and hair.",
     href: "/products/herbal-hair-oil",
     product: "Herbal Hair Oil",
-    image: "/images/herbal-hair-oil-marble.png",
+    image: "/images/herbal-hair-oil-v2.jpg",
   },
 ];
 

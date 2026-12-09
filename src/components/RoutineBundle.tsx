@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { MessageCircle } from "lucide-react";
 import { PRODUCTS } from "@/data/products";
 import { whatsappOrderUrl } from "@/data/site-config";
@@ -38,29 +37,17 @@ export default function RoutineBundle() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-          {routine.map((p) => (
-            p && (
+        <div className="mx-auto mt-8 flex max-w-4xl flex-wrap items-center justify-center gap-2 text-center">
+          {routine.map((p, index) => (
+            <span key={p.slug} className="inline-flex items-center gap-2">
+              {index > 0 && <span aria-hidden="true" className="text-jj-gold">+</span>}
               <Link
-                key={p.slug}
                 href={`/products/${p.slug}`}
-                className="group flex flex-col overflow-hidden rounded-[1.5rem] bg-white border border-jj-forest/[0.08] shadow-[0_16px_40px_-22px_rgba(24,60,50,0.28)] hover:-translate-y-1 hover:shadow-[0_30px_60px_-24px_rgba(24,60,50,0.35)] transition-all duration-300"
+                className="min-h-11 rounded-full border border-jj-forest/15 bg-white/70 px-4 py-2 text-sm font-medium text-jj-forest underline-offset-4 hover:underline"
               >
-                <div className={`relative aspect-square overflow-hidden ${p.imageFit === "contain" ? "bg-jj-paper" : ""}`}>
-                  <Image
-                    src={p.image}
-                    alt={p.name}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className={`${p.imageFit === "contain" ? "object-contain" : "object-cover"} transition-transform duration-700 ease-out group-hover:scale-105`}
-                  />
-                </div>
-                <div className="p-5">
-                  <h3 className="font-sans text-lg font-semibold text-jj-forest">{p.name.replace("JJ Haircare ", "")}</h3>
-                  <p className="mt-1 text-sm text-jj-gold font-medium">{p.price}</p>
-                </div>
+                {p.name.replace("JJ Haircare ", "")}
               </Link>
-            )
+            </span>
           ))}
         </div>
 
