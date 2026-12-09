@@ -1,8 +1,8 @@
 export const SITE_URL = "https://www.jjhaircare.com";
 export const SITE_NAME = "JJ Haircare";
-export const HOME_TITLE = "Natural Haircare Products Made in Nairobi | JJ Haircare";
+export const HOME_TITLE = "Natural Haircare Products Made in Nairobi, Kenya | JJ Haircare";
 export const HOME_SHARE_DESCRIPTION =
-  "Shop natural haircare products in Kenya, made in Nairobi. See hair oil, butters, a scalp mask and hair mist. Order on WhatsApp.";
+  "Shop natural haircare products, made in Nairobi, Kenya. See hair oil, butters, a scalp mask and hair mist. Order on WhatsApp.";
 
 const SUFFIX = ` | ${SITE_NAME}`;
 

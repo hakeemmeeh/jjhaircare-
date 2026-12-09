@@ -143,7 +143,7 @@ export default function Products() {
             }`}
           >
             <div className="h-full w-full">
-              <ProductCard product={product} />
+              <ProductCard product={product} sizes="(max-width: 369px) 78vw, (max-width: 639px) 288px, (max-width: 1023px) 42vw, (max-width: 1279px) 30vw, 260px" />
             </div>
           </div>
         ))}
