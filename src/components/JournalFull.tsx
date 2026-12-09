@@ -1,6 +1,30 @@
-
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
+
+const articles = [
+  {
+    href: "/journal/hair-porosity",
+    category: "Hair type",
+    title: "Hair Porosity: How to Tell What Your Hair Needs",
+    excerpt: "A simple way to understand low, medium and high porosity, and adjust your routine without overcomplicating it.",
+    image: "/images/luxury-mint-green-haircare-collection.png",
+  },
+  {
+    href: "/journal/natural-haircare-kenya",
+    category: "Natural hair",
+    title: "Natural Haircare in Kenya: What to Look For",
+    excerpt: "A practical look at moisture, plant-based ingredients and simple routines for natural hair.",
+    image: "/images/herbal-hair-oil-marble.png",
+  },
+  {
+    href: "/journal/herbal-haircare-nairobi",
+    category: "Ingredients",
+    title: "Herbal Haircare in Nairobi: A Simple Ingredient Guide",
+    excerpt: "Meet hibiscus, moringa, qasil and the oils used across the JJ Haircare range.",
+    image: "/images/hibiscus-hair-butter-glow.png",
+  },
+];
 
 export default function JournalFull() {
   return (
@@ -8,73 +32,74 @@ export default function JournalFull() {
       <div className="container mx-auto max-w-5xl px-6 md:px-12">
         <header className="mb-12 max-w-3xl">
           <p className="mb-4 text-sm font-medium uppercase tracking-wider text-jj-nude">
-            JJ Haircare Journal · Nairobi, Kenya
+            The Blog · JJ Haircare
           </p>
           <h1 className="mb-6 font-serif text-4xl leading-tight text-jj-black md:text-6xl">
-            Practical natural hair care guides
+            The JJ Haircare Journal
           </h1>
           <p className="text-lg leading-relaxed text-jj-charcoal/80 md:text-xl">
-            Clear notes on hair oil, hydration and simple routines for natural,
-            curly and coily hair. Each guide explains what a product can and
-            cannot do, so you can choose steps that suit your routine.
+            Straightforward articles about natural hair, everyday routines and herbal ingredients — written for healthy, manageable hair.
           </p>
         </header>
 
-        <article className="rounded-3xl border border-jj-gold/30 bg-white/70 p-6 md:p-10">
-          <p className="mb-3 text-sm font-medium uppercase tracking-wider text-jj-nude">
-            Routine basics
-          </p>
-          <h2 className="mb-4 font-serif text-3xl text-jj-black md:text-4xl">
+        <article className="overflow-hidden rounded-3xl border border-jj-gold/30 bg-white/75 md:grid md:grid-cols-[1.1fr_0.9fr]">
+          <div className="relative min-h-72 bg-jj-forest-soft/30 md:min-h-[420px]">
+            <Image
+              src="/images/hair-mist-mint-ad.png"
+              alt="JJ Haircare Hair Mist"
+              fill
+              sizes="(max-width: 768px) 100vw, 55vw"
+              className="object-contain p-6"
+            />
+          </div>
+          <div className="flex flex-col justify-center p-6 md:p-10">
+            <p className="mb-3 text-sm font-medium uppercase tracking-wider text-jj-nude">Featured · Hair care</p>
+            <h2 className="mb-4 font-serif text-3xl leading-tight text-jj-black md:text-4xl">
+              Does Hair Oil Moisturise Hair?
+            </h2>
+            <p className="mb-6 leading-relaxed text-jj-charcoal/75">
+              Hair oil and hydration are different steps. Learn what oil can do, where a hair mist may fit, and how to keep a routine simple.
+            </p>
             <Link
               href="/journal/oil-and-moisture"
-              className="underline decoration-jj-gold/50 underline-offset-4 hover:text-jj-olive"
+              className="inline-flex min-h-11 w-fit items-center gap-2 font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive"
             >
-              Does Hair Oil Moisturise Hair?
+              Read article
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
-          </h2>
-          <p className="mb-6 max-w-3xl leading-relaxed text-jj-charcoal/75">
-            Hair oil and hydration are different steps. This guide explains
-            what oil can do, why it is not a substitute for water, and where a
-            hair mist may fit between wash days.
-          </p>
-          <Link
-            href="/journal/oil-and-moisture"
-            className="inline-flex min-h-11 items-center gap-2 font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive"
-          >
-            Read the oil and moisture guide
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
+          </div>
         </article>
 
-        <section
-          aria-labelledby="journal-products-heading"
-          className="mt-12 border-t border-jj-gold/20 pt-8"
-        >
-          <h2
-            id="journal-products-heading"
-            className="mb-4 font-serif text-2xl text-jj-black md:text-3xl"
-          >
-            Products mentioned in the guide
-          </h2>
-          <p className="mb-5 max-w-3xl leading-relaxed text-jj-charcoal/75">
-            See the directions and ingredients for the two products discussed
-            in the article.
-          </p>
-          <div className="flex flex-wrap gap-x-6 gap-y-3">
-            <Link
-              href="/products/hair-mist"
-              className="inline-flex min-h-11 items-center gap-2 font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive"
-            >
-              JJ Haircare Hair Mist
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-            <Link
-              href="/products/herbal-hair-oil"
-              className="inline-flex min-h-11 items-center gap-2 font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive"
-            >
-              JJ Haircare Herbal Hair Oil
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+        <section aria-labelledby="latest-articles-heading" className="mt-12">
+          <div className="mb-6 flex items-end justify-between border-b border-jj-gold/20 pb-4">
+            <h2 id="latest-articles-heading" className="font-serif text-3xl text-jj-black md:text-4xl">Latest articles</h2>
+            <p className="hidden text-sm text-jj-charcoal/60 sm:block">From the JJ Journal</p>
+          </div>
+          <div className="grid gap-6 md:grid-cols-3">
+            {articles.map((article) => (
+              <article key={article.href} className="group overflow-hidden rounded-2xl border border-jj-gold/30 bg-white/70">
+                <Link href={article.href} className="block">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-jj-forest-soft/20">
+                    <Image
+                      src={article.image}
+                      alt=""
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-contain p-4 transition-transform duration-500 group-hover:scale-[1.02]"
+                    />
+                  </div>
+                  <div className="p-5 md:p-6">
+                    <p className="mb-2 text-xs font-medium uppercase tracking-wider text-jj-nude">{article.category}</p>
+                    <h3 className="mb-3 font-serif text-2xl leading-tight text-jj-black group-hover:text-jj-olive">{article.title}</h3>
+                    <p className="mb-5 text-sm leading-relaxed text-jj-charcoal/70">{article.excerpt}</p>
+                    <span className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-jj-forest underline underline-offset-4">
+                      Read article
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                  </div>
+                </Link>
+              </article>
+            ))}
           </div>
         </section>
       </div>

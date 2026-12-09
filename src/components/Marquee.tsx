@@ -1,8 +1,5 @@
 const ITEMS = [
-  "100% Natural Ingredients",
-  "Made in Nairobi",
-  "Order on WhatsApp",
-  "Herbal Oil · Butters · Mask · Mist",
+  "Natural haircare, made in Nairobi",
 ];
 
 export default function Marquee() {

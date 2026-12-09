@@ -17,6 +17,8 @@ const navLinks = [
   { name: "Contact", href: "/contact" },
 ];
 
+
+
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -30,7 +32,6 @@ export default function Navbar() {
       setIsScrolled(window.scrollY > 50);
     };
     window.addEventListener("scroll", handleScroll);
-    // Initialize state properly when component mounts
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -68,9 +69,6 @@ export default function Navbar() {
     };
   }, [mobileMenuOpen]);
 
-  // On non-home pages, the navbar is always solid unless we want it transparent over a dark section.
-  // But since our subpages have varied light/dark backgrounds starting at the top,
-  // making it always solid on non-home pages is safer for visibility.
   const isSolid = !isHomePage || isScrolled;
   const textColor = isSolid ? "text-jj-paper" : "text-jj-forest";
 
@@ -187,7 +185,7 @@ export default function Navbar() {
               opacity: mobileMenuOpen ? 1 : 0,
               transform: mobileMenuOpen ? "translateY(0)" : "translateY(20px)",
               transition: "opacity 0.4s ease, transform 0.4s ease",
-              transitionDelay: mobileMenuOpen ? `${0.1 + navLinks.length * 0.05}s` : "0s",
+              transitionDelay: mobileMenuOpen ? `${0.1 + (navLinks.length + 1.5) * 0.05}s` : "0s",
             }}
           >
             <Link href="/products" onClick={() => setMobileMenuOpen(false)} className="bg-jj-forest text-jj-paper font-medium px-10 py-4 rounded-full tracking-wider text-lg w-full hover:bg-jj-forest-soft transition-colors cursor-pointer text-center block">

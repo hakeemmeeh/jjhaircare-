@@ -1,6 +1,7 @@
 import { PRODUCTS } from "@/data/products";
 import ProductCard from "@/components/ProductCard";
 import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 const productGuides = [
   {
@@ -32,6 +33,27 @@ const productGuides = [
     title: "Hair Mist",
     description:
       "A lightweight refresh for damp or dry hair between wash days. Follow the bottle directions and reapply when your hair needs a refresh.",
+  },
+];
+
+const pillarGuides = [
+  {
+    slug: "/journal/hair-porosity",
+    title: "Hair Porosity Guide",
+    description: "Test your porosity (low/medium/high) at home. Match each type to the right JJ Haircare products and routines.",
+    category: "Hair type guide",
+  },
+  {
+    slug: "/journal/natural-haircare-kenya",
+    title: "Natural Haircare in Kenya",
+    description: "Why plant-based works for African hair. What to look for. JJ Haircare's Nairobi-made range explained.",
+    category: "Kenya guide",
+  },
+  {
+    slug: "/journal/herbal-haircare-nairobi",
+    title: "Herbal Haircare in Nairobi",
+    description: "Hero herbs (hibiscus, moringa, qasil) behind each product. Why made-in-Nairobi matters for freshness and efficacy.",
+    category: "Ingredient guide",
   },
 ];
 
@@ -91,6 +113,40 @@ export default function ProductGrid() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section aria-labelledby="pillar-guides-heading" className="mx-auto mt-16 max-w-6xl">
+          <div className="mb-8 max-w-3xl">
+            <p className="eyebrow mb-3">Complete hair care guides</p>
+            <h2
+              id="pillar-guides-heading"
+              className="mb-4 font-serif text-3xl text-jj-black md:text-4xl"
+            >
+              Deeper guides for better choices
+            </h2>
+            <p className="text-jj-charcoal/75 leading-relaxed">
+              Understand your hair type, learn what works for Kenyan hair, and know the herbs behind every product.
+            </p>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-3">
+            {pillarGuides.map((guide) => (
+              <Link
+                key={guide.slug}
+                href={guide.slug}
+                className="group rounded-2xl border border-jj-gold/30 bg-white/60 p-6 transition-colors hover:border-jj-gold/50"
+              >
+                <p className="mb-2 text-sm font-medium uppercase tracking-wider text-jj-nude">{guide.category}</p>
+                <h3 className="mb-3 font-serif text-xl text-jj-black group-hover:text-jj-forest transition-colors">
+                  {guide.title}
+                </h3>
+                <p className="text-sm text-jj-charcoal/70 mb-4">{guide.description}</p>
+                <span className="inline-flex items-center gap-1 text-sm font-medium text-jj-forest group-hover:gap-2 transition-gap">
+                  Read guide <ArrowRight className="h-4 w-4" />
+                </span>
+              </Link>
+            ))}
+          </div>
         </section>
       </div>
     </section>

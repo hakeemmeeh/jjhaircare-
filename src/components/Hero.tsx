@@ -153,7 +153,7 @@ export default function Hero() {
             Shop herbal hair oil, hair butters, a scalp mask and hair mist. Each product is made for natural, curly and coily hair.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto mb-8">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto">
             <Link
               href="/contact#order"
               className="inline-flex items-center justify-center gap-2.5 bg-jj-forest text-jj-paper font-medium px-8 py-4 min-h-[52px] rounded-full text-sm tracking-[0.08em] whitespace-nowrap hover:bg-jj-forest-soft transition-colors duration-300"
@@ -168,11 +168,6 @@ export default function Hero() {
               Shop the collection
             </Link>
           </div>
-
-          <ul className="mt-2 md:mt-4 flex flex-wrap gap-x-6 gap-y-2 text-xs sm:text-sm tracking-[0.04em] text-jj-charcoal/60">
-            <li className="flex items-center gap-2"><span aria-hidden="true" className="h-1 w-1 rounded-full bg-jj-accent" />100% natural ingredients</li>
-            <li className="flex items-center gap-2"><span aria-hidden="true" className="h-1 w-1 rounded-full bg-jj-accent" />Oil · Butters · Scalp mask · Mist</li>
-          </ul>
         </div>
 
         {/* Right: rotating product image with 3D tilt + glare (stacked below text on mobile) */}

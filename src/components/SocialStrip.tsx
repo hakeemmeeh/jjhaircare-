@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowRight, Headphones, Instagram, Play } from "lucide-react";
 import { SOCIALS } from "@/data/site-config";
 
@@ -29,6 +30,31 @@ const tiles = [
     text: "Lessons from building JJ Haircare, from our founder.",
     href: `${TIKTOK}/video/7701399169507921172`,
     tone: "bg-[#ebe9df]",
+  },
+];
+
+/** Short Journal previews for the homepage */
+const journalArticles = [
+  {
+    category: "Hair care",
+    title: "Does Hair Oil Moisturise Hair?",
+    excerpt: "Oil is useful, but water-based hydration is a separate step.",
+    href: "/journal/oil-and-moisture",
+    image: "/images/herbal-oil-pour-v5.jpg",
+  },
+  {
+    category: "Hair type",
+    title: "How to Understand Your Hair Porosity",
+    excerpt: "Low, medium or high: learn what your hair may need.",
+    href: "/journal/hair-porosity",
+    image: "/images/scalp-detox-face-v4.jpg",
+  },
+  {
+    category: "Ingredients",
+    title: "Herbal Haircare, Made in Nairobi",
+    excerpt: "A simple guide to hibiscus, moringa and other herbs.",
+    href: "/journal/herbal-haircare-nairobi",
+    image: "/images/moringa-hair-butter-showcase.png",
   },
 ];
 
@@ -101,6 +127,72 @@ export default function SocialStrip() {
           })}
         </ul>
       </div>
+
+      {/* Journal preview */}
+      <div id="journal" className="px-6 md:px-12 mt-16">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-7 flex items-end justify-between gap-6">
+            <div>
+              <p className="eyebrow mb-3">The Journal</p>
+              <h2 className="font-serif text-3xl md:text-4xl text-jj-forest leading-[1.1]">
+                Latest hair care articles
+              </h2>
+            </div>
+            <Link
+              href="/journal"
+              className="hidden min-h-11 items-center gap-2 text-sm font-medium text-jj-forest underline underline-offset-4 sm:inline-flex"
+            >
+              View all articles
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
+
+          <div className="grid gap-5 md:grid-cols-3">
+            {journalArticles.map((article) => (
+              <article
+                key={article.href}
+                className="group overflow-hidden rounded-2xl border border-jj-forest/10 bg-white transition-all duration-300 hover:-translate-y-1 hover:border-jj-accent/50 hover:shadow-[0_20px_40px_-16px_rgba(24,60,50,0.28)]"
+              >
+                <Link href={article.href} className="block">
+                  <div className="relative aspect-[16/10] overflow-hidden bg-jj-forest-soft/20">
+                    <Image
+                      src={article.image}
+                      alt=""
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      className="object-contain p-3 transition-transform duration-500 group-hover:scale-[1.02]"
+                    />
+                  </div>
+                  <div className="p-5">
+                    <p className="mb-2 text-xs font-medium uppercase tracking-wider text-jj-gold">
+                      {article.category}
+                    </p>
+                    <h3 className="font-serif text-xl leading-tight text-jj-forest group-hover:text-jj-gold transition-colors">
+                      {article.title}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-jj-charcoal/65">
+                      {article.excerpt}
+                    </p>
+                    <span className="mt-5 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-jj-forest">
+                      Read article
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
+                    </span>
+                  </div>
+                </Link>
+              </article>
+            ))}
+          </div>
+
+          <Link
+            href="/journal"
+            className="mt-6 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-jj-forest/30 text-sm font-medium text-jj-forest sm:hidden"
+          >
+            View all articles
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </div>
+      </div>
+
     </section>
   );
 }

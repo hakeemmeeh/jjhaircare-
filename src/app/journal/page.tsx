@@ -4,7 +4,7 @@ import JournalFull from "@/components/JournalFull";
 import Footer from "@/components/Footer";
 
 export const metadata = pageMeta({
-  title: "Natural Hair Care Journal & Guides",
+  title: "Hair Care Blog & Journal",
   description:
     "Practical guides to hair oil, hydration and natural-hair routines from JJ Haircare in Nairobi, Kenya.",
   path: "/journal",

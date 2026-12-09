@@ -1,6 +1,4 @@
 import { Suspense } from "react";
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
@@ -77,34 +75,7 @@ export default function Home() {
         </Suspense>
       </div>
 
-      {/* 3a. Hair routine finder */}
-      <section
-        className="relative z-[21] overflow-hidden bg-paper px-6 py-6 md:px-12 md:py-8"
-        aria-labelledby="hair-quiz-heading"
-      >
-        <div className="mx-auto flex max-w-7xl flex-col items-start gap-6 rounded-[1.75rem] bg-jj-forest p-7 md:flex-row md:items-center md:justify-between md:p-10">
-          <div className="max-w-2xl">
-            <p className="mb-3 text-xs font-semibold uppercase tracking-[0.18em] text-jj-gold">
-              Find your hair routine
-            </p>
-            <h2 id="hair-quiz-heading" className="font-serif text-3xl leading-tight text-jj-paper md:text-4xl">
-              Not sure where to start?
-            </h2>
-            <p className="mt-3 max-w-xl leading-relaxed text-jj-paper/80">
-              First, answer four quick questions. Then see which products fit your hair and routine.
-            </p>
-          </div>
-          <Link
-            href="/quiz"
-            className="inline-flex min-h-[52px] w-full shrink-0 items-center justify-center gap-2.5 rounded-full bg-jj-accent px-7 py-4 text-sm font-medium tracking-wide text-jj-charcoal transition-colors hover:bg-[#d0a24a] cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-jj-paper md:w-auto"
-          >
-            Find my routine
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
-        </div>
-      </section>
-
-      {/* 3b. Bundle */}
+      {/* 3a. Bundle */}
       <div className="relative z-[22] overflow-hidden bg-paper">
         <RoutineBundle />
       </div>
@@ -114,17 +85,17 @@ export default function Home() {
         <DeliveryStrip />
       </div>
 
-      {/* 5b. Social strip */}
+      {/* 5. Social strip */}
       <div className="relative z-[45] overflow-hidden bg-paper">
         <SocialStrip />
       </div>
 
-      {/* 5c. FAQ teaser */}
+      {/* 6. FAQ teaser */}
       <div className="relative z-[48] overflow-hidden bg-stone">
         <FaqTeaser />
       </div>
 
-      {/* 6. Footer */}
+      {/* 7. Footer */}
       <div className="relative z-50 overflow-hidden bg-jj-forest">
         <Footer />
       </div>
