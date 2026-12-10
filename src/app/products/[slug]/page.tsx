@@ -18,6 +18,41 @@ const ROUTINE_FOR: Record<string, [string, string]> = {
   "hair-mist": ["herbal-hair-oil", "hibiscus-hair-butter"],
 };
 
+const SCALP_MASK_FAQS = [
+  {
+    question: "What does a scalp detox mask do?",
+    answer: "It is a cleansing step designed to help remove product build-up and cleanse the scalp and hair.",
+  },
+  {
+    question: "Is the JJ Haircare Scalp Detox Mask suitable for all hair types?",
+    answer: "Yes. The product information presents it as suitable for all hair types, especially where there is product build-up, dry or itchy scalp, or flakiness.",
+  },
+  {
+    question: "Can I use this mask on colour-treated hair?",
+    answer: "The existing product information says it is safe for colour-treated hair. Follow the directions on the tube.",
+  },
+  {
+    question: "How often should I use a scalp detox mask?",
+    answer: "The product directions recommend using it 1–2 times a week.",
+  },
+  {
+    question: "How long should I leave the mask on?",
+    answer: "Leave it on for 20–30 minutes, then rinse thoroughly with lukewarm water, as directed.",
+  },
+  {
+    question: "Does a scalp detox mask remove product build-up?",
+    answer: "Removing build-up is one of the stated benefits of this mask. Use it as directed as part of your cleansing routine.",
+  },
+  {
+    question: "What are the featured ingredients in JJ Haircare Scalp Detox Mask?",
+    answer: "The featured ingredients are Qasil, flaxseed, honey, rice protein and vitamin B5. The complete ingredient list is printed on the product tube.",
+  },
+  {
+    question: "Is this product suitable for a dry or itchy scalp?",
+    answer: "The product information lists dry or itchy scalp and flakiness among the situations it is intended for. It is a cosmetic product, not a treatment for a scalp condition.",
+  },
+];
+
 const BUNDLE_DISCOUNT = 0.1; // 10% off when buying the routine
 
 function priceOf(p?: string): number {
@@ -62,6 +97,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     notFound();
   }
   const isHerbalHairOil = product.slug === "herbal-hair-oil";
+  const isScalpDetoxMask = product.slug === "scalp-detox-mask";
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -246,7 +282,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                       </ul>
                     ),
                   },
-                  ...(!isHerbalHairOil
+                  ...(!isHerbalHairOil && !isScalpDetoxMask
                     ? [{
                         title: "How to Use",
                         body: (
@@ -280,6 +316,116 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
             </div>
           </div>
+
+          {isScalpDetoxMask && (
+            <div className="mt-16 border-t border-jj-black/10 pt-12 md:mt-20 md:pt-16">
+              <div className="mx-auto max-w-4xl space-y-10">
+                <section aria-labelledby="scalp-mask-for">
+                  <h2 id="scalp-mask-for" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    Who Is JJ Haircare Scalp Detox Mask For?
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    This scalp mask for product build-up may suit people experiencing residue, dry scalp, itchiness or flakiness. It is presented as suitable for all hair types, and the existing product information says it is safe for colour-treated hair. If you are looking for a scalp detox mask in Kenya, use it as directed as part of your hair-care routine.
+                  </p>
+                </section>
+
+                <section aria-labelledby="scalp-mask-why">
+                  <h2 id="scalp-mask-why" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    Why Use a Scalp Detox Mask?
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    Styling creams, gels and oils can leave residue on the hair and scalp over time. Regular cleansing helps remove product build-up as part of a hair-care routine. A scalp cleansing mask can be one option for that step; it does not treat scalp diseases or medical conditions. For more routine guidance, read our{" "}
+                    <Link href="/journal/natural-haircare-kenya" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      guide to natural haircare in Kenya
+                    </Link>
+                    .
+                  </p>
+                </section>
+
+                <section aria-labelledby="scalp-mask-ingredients">
+                  <h2 id="scalp-mask-ingredients" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    Featured Ingredients
+                  </h2>
+                  <p className="mb-5 text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    The mask features five ingredients with common cosmetic uses. Those uses describe ingredient roles generally, not guaranteed results from this formula.
+                  </p>
+                  <dl className="grid gap-4 sm:grid-cols-2">
+                    <div className="rounded-2xl border border-jj-black/10 bg-white/60 p-5">
+                      <dt className="font-serif text-xl text-jj-black">Qasil</dt>
+                      <dd className="mt-2 leading-relaxed text-jj-charcoal/80">Included as a cleansing ingredient in the mask.</dd>
+                    </div>
+                    <div className="rounded-2xl border border-jj-black/10 bg-white/60 p-5">
+                      <dt className="font-serif text-xl text-jj-black">Flaxseed</dt>
+                      <dd className="mt-2 leading-relaxed text-jj-charcoal/80">Commonly used in hair cosmetics for a conditioning feel and slip.</dd>
+                    </div>
+                    <div className="rounded-2xl border border-jj-black/10 bg-white/60 p-5">
+                      <dt className="font-serif text-xl text-jj-black">Honey</dt>
+                      <dd className="mt-2 leading-relaxed text-jj-charcoal/80">Often used as a humectant to help attract and retain moisture.</dd>
+                    </div>
+                    <div className="rounded-2xl border border-jj-black/10 bg-white/60 p-5">
+                      <dt className="font-serif text-xl text-jj-black">Rice protein</dt>
+                      <dd className="mt-2 leading-relaxed text-jj-charcoal/80">Used in hair-care formulas for conditioning and film-forming properties.</dd>
+                    </div>
+                    <div className="rounded-2xl border border-jj-black/10 bg-white/60 p-5">
+                      <dt className="font-serif text-xl text-jj-black">Vitamin B5</dt>
+                      <dd className="mt-2 leading-relaxed text-jj-charcoal/80">Commonly used as a conditioning and moisture-supporting ingredient.</dd>
+                    </div>
+                  </dl>
+                  <p className="mt-5 leading-relaxed text-jj-charcoal/80">
+                    These are general cosmetic roles; the complete ingredient list is printed on the product tube. See our{" "}
+                    <Link href="/journal/herbal-haircare-nairobi" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      herbal ingredient guide
+                    </Link>{" "}
+                    for more about ingredients used across the range.
+                  </p>
+                </section>
+
+                <section aria-labelledby="scalp-mask-routine">
+                  <h2 id="scalp-mask-routine" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    How to Include the Scalp Detox Mask in Your Hair-Care Routine
+                  </h2>
+                  <ol className="space-y-3 text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    {product.howToUse.split("\n").filter(Boolean).map((step, i) => (
+                      <li key={i} className="flex items-start gap-3">
+                        <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-jj-black/30 font-mono text-xs text-jj-black">
+                          {i + 1}
+                        </span>
+                        <span>{step.replace(/^\s*\d+[.)]\s*/, "")}</span>
+                      </li>
+                    ))}
+                  </ol>
+                  <p className="mt-5 leading-relaxed text-jj-charcoal/80">
+                    After rinsing, continue with your usual routine. You can explore related options such as{" "}
+                    <Link href="/products/hair-mist" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      Hair Mist
+                    </Link>{" "}
+                    or{" "}
+                    <Link href="/products/moringa-hair-butter" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      Moringa Hair Butter
+                    </Link>
+                    .
+                  </p>
+                </section>
+
+                <section aria-labelledby="scalp-mask-faq">
+                  <h2 id="scalp-mask-faq" className="mb-6 font-serif text-3xl text-jj-black md:text-4xl">
+                    Frequently Asked Questions
+                  </h2>
+                  <div className="divide-y divide-jj-black/10 border-y border-jj-black/10">
+                    {SCALP_MASK_FAQS.map(({ question, answer }) => (
+                      <details key={question} className="group">
+                        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                          {question}
+                          <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                        </summary>
+                        <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">{answer}</p>
+                      </details>
+                    ))}
+                  </div>
+                </section>
+              </div>
+            </div>
+          )}
 
           {isHerbalHairOil && (
             <div className="mt-16 border-t border-jj-black/10 pt-12 md:mt-20 md:pt-16">
