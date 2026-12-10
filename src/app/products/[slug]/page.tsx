@@ -53,6 +53,37 @@ const SCALP_MASK_FAQS = [
   },
 ];
 
+const MORINGA_HAIR_BUTTER_FAQS = [
+  {
+    question: "Is Moringa Hair Butter suitable for 4C hair?",
+    answer: "Yes. It is described for natural, curly and coily hair from 3A to 4C, including 4C hair.",
+  },
+  {
+    question: "Can I use it on fine natural hair?",
+    answer: "The product guidance says it is especially suited to fine-to-medium strands. Start with a small amount and adjust to your hair.",
+  },
+  {
+    question: "Can I use it for twist-outs and protective styles?",
+    answer: "Yes. The product information lists protective styling and twist-outs as suitable uses.",
+  },
+  {
+    question: "Does hair butter replace a water-based moisturiser?",
+    answer: "No. Hair butter can condition and soften hair, but it does not add water. Use a water-based moisturiser when your hair needs hydration.",
+  },
+  {
+    question: "How much hair butter should I apply?",
+    answer: "Start with a small amount, then adjust according to your hair length, thickness and styling needs.",
+  },
+  {
+    question: "Can I apply it to damp or dry hair?",
+    answer: "Yes. The directions say to start with clean hair, damp or dry.",
+  },
+  {
+    question: "What are the featured ingredients?",
+    answer: "The featured ingredients are moringa oil and shea butter. The full ingredient list is printed on the jar.",
+  },
+];
+
 const BUNDLE_DISCOUNT = 0.1; // 10% off when buying the routine
 
 function priceOf(p?: string): number {
@@ -98,6 +129,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   }
   const isHerbalHairOil = product.slug === "herbal-hair-oil";
   const isScalpDetoxMask = product.slug === "scalp-detox-mask";
+  const isMoringaHairButter = product.slug === "moringa-hair-butter";
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -282,7 +314,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                       </ul>
                     ),
                   },
-                  ...(!isHerbalHairOil && !isScalpDetoxMask
+                  ...(!isHerbalHairOil && !isScalpDetoxMask && !isMoringaHairButter
                     ? [{
                         title: "How to Use",
                         body: (
@@ -561,6 +593,101 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                     </Link>{" "}
                     first, then apply the butter where you want richer conditioning, such as dry ends.
                   </p>
+                </section>
+              </div>
+            </div>
+          )}
+
+          {isMoringaHairButter && (
+            <div className="mt-16 border-t border-jj-black/10 pt-12 md:mt-20 md:pt-16">
+              <div className="mx-auto max-w-4xl space-y-10">
+                <section aria-labelledby="moringa-for">
+                  <h2 id="moringa-for" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    Who Is JJ Haircare Moringa Hair Butter For?
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    It is suited to natural, curly and coily hair from 3A to 4C, particularly fine-to-medium strands that need conditioning and moisture without heavy buildup. It can also be used for protective styling and twist-outs. Our{" "}
+                    <Link href="/journal/hair-porosity" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      hair porosity guide
+                    </Link>{" "}
+                    offers more context on choosing products for your hair.
+                  </p>
+                </section>
+
+                <section aria-labelledby="moringa-benefits">
+                  <h2 id="moringa-benefits" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    How Does Moringa Hair Butter Help Dry Hair?
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    Hair butter can condition the hair, helping it feel softer and easier to manage when it feels dry. Its emollient layer can also help reduce moisture loss, but butter does not add water or replace a water-based moisturiser. For a layered routine, try{" "}
+                    <Link href="/products/hair-mist" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      Hair Mist
+                    </Link>{" "}
+                    before the butter. Read our{" "}
+                    <Link href="/journal/oil-and-moisture" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      guide to hair oil and moisture
+                    </Link>{" "}
+                    for more routine context, or explore{" "}
+                    <Link href="/products/herbal-hair-oil" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      JJ Haircare Herbal Hair Oil
+                    </Link>{" "}
+                    as a separate oil-based step.
+                  </p>
+                </section>
+
+                <section aria-labelledby="moringa-how-to-use">
+                  <h2 id="moringa-how-to-use" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    How to Use Moringa Hair Butter
+                  </h2>
+                  <ol className="space-y-3 text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    {product.howToUse.split("\n").filter(Boolean).map((step, i) => (
+                      <li key={i} className="flex items-start gap-3">
+                        <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-jj-black/30 font-mono text-xs text-jj-black">
+                          {i + 1}
+                        </span>
+                        <span>{step.replace(/^\s*\d+[.)]\s*/, "")}</span>
+                      </li>
+                    ))}
+                  </ol>
+                  <p className="mt-5 leading-relaxed text-jj-charcoal/80">
+                    A small amount is a good starting point. Adjust it according to your hair length, thickness and styling needs.
+                  </p>
+                </section>
+
+                <section aria-labelledby="moringa-ingredients">
+                  <h2 id="moringa-ingredients" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    Featured Ingredients
+                  </h2>
+                  <dl className="grid gap-4 sm:grid-cols-2">
+                    <div className="rounded-2xl border border-jj-black/10 bg-white/60 p-5">
+                      <dt className="font-serif text-xl text-jj-black">Moringa oil</dt>
+                      <dd className="mt-2 leading-relaxed text-jj-charcoal/80">An emollient oil commonly used in hair cosmetics to condition and soften hair.</dd>
+                    </div>
+                    <div className="rounded-2xl border border-jj-black/10 bg-white/60 p-5">
+                      <dt className="font-serif text-xl text-jj-black">Shea butter</dt>
+                      <dd className="mt-2 leading-relaxed text-jj-charcoal/80">An emollient ingredient used to condition hair and help reduce moisture loss.</dd>
+                    </div>
+                  </dl>
+                  <p className="mt-5 leading-relaxed text-jj-charcoal/80">
+                    These are featured ingredients, not the complete ingredient list. The full list is printed on the jar.
+                  </p>
+                </section>
+
+                <section aria-labelledby="moringa-faq">
+                  <h2 id="moringa-faq" className="mb-6 font-serif text-3xl text-jj-black md:text-4xl">
+                    Frequently Asked Questions
+                  </h2>
+                  <div className="divide-y divide-jj-black/10 border-y border-jj-black/10">
+                    {MORINGA_HAIR_BUTTER_FAQS.map(({ question, answer }) => (
+                      <details key={question} className="group">
+                        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                          {question}
+                          <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                        </summary>
+                        <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">{answer}</p>
+                      </details>
+                    ))}
+                  </div>
                 </section>
               </div>
             </div>
