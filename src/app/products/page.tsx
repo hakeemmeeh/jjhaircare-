@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 export const metadata = pageMeta({
   title: "Shop Natural Hair Oil, Butter, Mask & Mist",
   description:
-    "Explore JJ Haircare: Herbal Hair Oil, Scalp Detox Mask, Hibiscus Hair Butter, Moringa Hair Butter and Hair Mist — natural hair care from Nairobi.",
+    "Shop JJ Haircare's natural hair oil, scalp detox mask, hibiscus and moringa hair butters, and hair mist. Discover your haircare routine with products made in Nairobi, Kenya.",
   path: "/products",
 });
 

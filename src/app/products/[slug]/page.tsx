@@ -29,10 +29,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const product = PRODUCTS.find((p) => p.slug === slug);
   if (!product) return {};
   const name = product.name.replace("JJ Haircare ", "");
-  const title = `${name} in Nairobi, Kenya`;
+  const isHibiscusHairButter = product.slug === "hibiscus-hair-butter";
+  const title = isHibiscusHairButter
+    ? "Hibiscus Hair Butter in Kenya"
+    : `${name} in Nairobi, Kenya`;
   const lead = `${name}${product.price ? ` (${product.price})` : ""}, made in Nairobi. `;
   const tail = " Order on WhatsApp.";
-  const description = lead + clip(product.description, 155 - lead.length - tail.length) + tail;
+  const description = isHibiscusHairButter
+    ? "Discover JJ Haircare Hibiscus Hair Butter, made with hibiscus extract, shea butter, aloe vera and natural oils. Nourish dry hair, enhance shine and reduce breakage. Order in Kenya."
+    : lead + clip(product.description, 155 - lead.length - tail.length) + tail;
   const ogImage = product.ogImage ?? product.image;
   return {
     title: seoTitle(title),
@@ -272,6 +277,43 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
             </div>
           </div>
+
+          {product.slug === "hibiscus-hair-butter" && (
+            <div className="mt-16 border-t border-jj-black/10 pt-12 md:mt-20 md:pt-16">
+              <div className="mx-auto max-w-4xl space-y-10">
+                <section aria-labelledby="hibiscus-for">
+                  <h2 id="hibiscus-for" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    Who is JJ Haircare Hibiscus Hair Butter for?
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    It suits natural hair textures from 3A to 4C, especially dry, damaged or colour-treated hair. It may be a good fit for thick, high-porosity hair that needs richer, longer-lasting moisture.
+                  </p>
+                </section>
+
+                <section aria-labelledby="hibiscus-benefits">
+                  <h2 id="hibiscus-benefits" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    How does Hibiscus Hair Butter help dry natural hair?
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    The formula includes hibiscus extract, shea butter, aloe vera and natural oils. JJ Haircare highlights hibiscus for its amino acids and antioxidants. The finished butter is designed to help maintain moisture, add natural shine and reduce breakage. Refer to the jar for the full ingredient list.
+                  </p>
+                </section>
+
+                <section aria-labelledby="hibiscus-how-to-use">
+                  <h2 id="hibiscus-how-to-use" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    How to use Hibiscus Hair Butter
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    Warm a small amount between your palms and work it through your hair, focusing on the lengths and ends. A little goes a long way. In a routine, use a water-based step such as{" "}
+                    <Link href="/products/hair-mist" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      Hair Mist
+                    </Link>{" "}
+                    first, then apply the butter where you want richer conditioning, such as dry ends.
+                  </p>
+                </section>
+              </div>
+            </div>
+          )}
 
           {/* Bundle Section */}
           <div className="mt-16 border-t border-jj-black/10 pt-14 md:mt-32 md:pt-24">

@@ -8,9 +8,11 @@ import { whatsappOrderUrl } from "@/data/site-config";
 export default function ProductCard({
   product,
   sizes = "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw",
+  linkText,
 }: {
   product: Pick<Product, "name" | "slug" | "description" | "tagline" | "price" | "image" | "hoverImage" | "imageFit" | "badge">;
   sizes?: string;
+  linkText?: string;
 }) {
   const fit = product.imageFit ?? "cover";
   const shortName = product.name.replace("JJ Haircare ", "");
@@ -55,7 +57,7 @@ export default function ProductCard({
         <div className="flex items-start justify-between gap-2 sm:gap-3">
           <h3 className="min-w-0 font-serif text-lg font-semibold leading-tight text-jj-forest sm:text-xl">
             <Link href={`/products/${product.slug}`} className="hover:underline focus-visible:underline">
-              {shortName}
+              {linkText ?? shortName}
             </Link>
           </h3>
           {product.price && (

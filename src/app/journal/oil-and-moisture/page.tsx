@@ -118,7 +118,7 @@ export default function OilAndMoistureArticlePage() {
               <p className="mt-4">
                 For hair that needs richer conditioning, a creamy hair butter can complement your routine. Products containing shea butter and aloe vera can help soften dry strands and support moisture retention. Explore{" "}
                 <Link href="/products/hibiscus-hair-butter" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
-                  deep moisture for dry hair
+                  hibiscus hair butter for natural hair
                 </Link>
                 .
               </p>

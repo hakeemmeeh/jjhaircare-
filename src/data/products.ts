@@ -76,7 +76,7 @@ export const PRODUCTS: Product[] = [
     name: "JJ Haircare Hibiscus Hair Butter",
     slug: "hibiscus-hair-butter",
     tagline: "Moisture. Shine. Strength.",
-    description: "A rich, creamy hair butter made with hibiscus extract, shea butter, aloe vera and natural oils for deep moisture, natural shine and stronger hair.",
+    description: "JJ Haircare Hibiscus Hair Butter is a rich, moisturising hair treatment made with hibiscus extract, shea butter, aloe vera and natural oils. Designed for dry, damaged and high-porosity hair, it helps maintain moisture, enhance natural shine and reduce breakage. Suitable for natural hair textures from 3A to 4C.",
     price: "KES 1,500",
     image: "/images/hibiscus-hair-butter-glow.png",
     ogImage: "/images/og-hibiscus-hair-butter.jpg",
