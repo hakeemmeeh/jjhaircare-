@@ -1,16 +1,17 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, ChevronDown } from "lucide-react";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { pageMeta, SITE_NAME, SITE_URL } from "@/lib/seo";
 
 const ARTICLE_PATH = "/journal/oil-and-moisture";
 const ARTICLE_TITLE = "Does Hair Oil Moisturise Hair?";
+const ARTICLE_META_TITLE = "Does Oil Moisturize Hair? What Hair Oil Actually Does";
 const ARTICLE_DESCRIPTION =
-  "Learn how hair oil and hydration differ, where a hair mist can fit in a routine, and how to use JJ Haircare products as directed.";
+  "Does oil moisturize hair? Learn how hair oils work, why they don't add water, and how to combine hair mist, oil and hair butter in your routine.";
 
 export const metadata = pageMeta({
-  title: ARTICLE_TITLE,
+  title: ARTICLE_META_TITLE,
   description: ARTICLE_DESCRIPTION,
   path: ARTICLE_PATH,
 });
@@ -74,68 +75,173 @@ export default function OilAndMoistureArticlePage() {
           <h1 className="mb-8 font-serif text-4xl leading-tight text-jj-black md:text-6xl">
             Does Hair Oil Moisturise Hair?
           </h1>
-          <p className="mb-12 text-xl leading-relaxed text-jj-charcoal/80 md:text-2xl">
-            Oil and hydration are not the same step. Hair oil can help soften hair and add shine, but oil on its own does not add water. If your hair still feels dry after oiling, adding more oil may not be the answer.
+          <p className="mb-5 text-xl leading-relaxed text-jj-charcoal/80 md:text-2xl">
+            Does hair oil moisturize hair? Not by adding water. Hydration means adding water to hair. Oils are generally emollient or occlusive ingredients that can condition and soften strands, improve lubrication, reduce friction and, depending on the oil and how it is used, help limit moisture loss.
+          </p>
+          <p className="mb-12 leading-relaxed text-jj-charcoal/80 md:text-lg">
+            Different oils and formulas behave differently, and results depend on the product and your routine. Oil can be part of a moisturising routine, but it does not replace water-based hydration or conditioning.
           </p>
 
-          <div className="space-y-8 text-base leading-8 text-jj-charcoal/85 md:text-lg">
+          <div className="space-y-10 text-base leading-8 text-jj-charcoal/85 md:text-lg">
             <section aria-labelledby="oil-role">
               <h2 id="oil-role" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
-                What does hair oil do?
+                What Does Hair Oil Actually Do?
+              </h2>
+              <p className="mb-4">
+                Oils do not all behave the same way, and not every oil penetrates the hair shaft. Depending on the oil, formula and use, hair oil may:
+              </p>
+              <ul className="list-disc space-y-3 pl-6">
+                <li><strong>Help soften hair:</strong> Oils can improve how strands feel and make hair easier to manage.</li>
+                <li><strong>Reduce friction:</strong> Lubrication can reduce friction between strands during handling and styling.</li>
+                <li><strong>Add shine:</strong> Some oils can smooth the hair surface and improve its appearance.</li>
+                <li><strong>Help limit moisture loss:</strong> Some oils can help slow water loss when used as part of a suitable routine.</li>
+              </ul>
+            </section>
+
+            <section aria-labelledby="dry-after-oiling">
+              <h2 id="dry-after-oiling" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                Why Does Hair Still Feel Dry After Oiling?
               </h2>
               <p>
-                Hair oil is one possible part of a routine. Depending on the product and your hair, it may help hair feel softer or look shinier. It is different from a water-based product, so applying oil alone is not the same as adding hydration.
+                Applying oil to dry hair does not necessarily address dryness because oil does not supply water. Other things to consider include:
               </p>
+              <ul className="mt-4 list-disc space-y-3 pl-6">
+                <li>Your routine may need a water-based moisturising or conditioning product.</li>
+                <li>Using too much oil may leave hair feeling greasy or weighed down.</li>
+                <li>Your hair may need cleansing or conditioning rather than another layer of oil.</li>
+                <li>Your hair’s needs can vary with its texture, condition and routine.</li>
+              </ul>
               <p className="mt-4">
-                If your hair still feels dry after applying oil, consider adding a{" "}
-                <Link href="/products/hair-mist" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
-                  water-based hair mist
-                </Link>{" "}
-                to your routine. A hair mist can help refresh your strands between wash days.
-              </p>
-              <p className="mt-4">
-                Although oil does not provide water-based hydration, it can still play an important role in a hair care routine. A{" "}
-                <Link href="/products/herbal-hair-oil" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
-                  natural herbal hair oil
-                </Link>{" "}
-                can help nourish the strands, improve softness and reduce breakage.
-              </p>
-              <p className="mt-4">
-                That is the idea behind our short video: oil can have a place in your routine, but it should not be treated as a substitute for every other kind of hair care. Your routine can be simple, and it should work for your hair rather than follow a fixed formula.
+                This does not mean oil always makes hair drier. It means oil alone may not meet every hair-care need.
               </p>
             </section>
 
-            <section aria-labelledby="hair-mist">
-              <h2 id="hair-mist" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
-                Where can a hair mist fit?
+            <section aria-labelledby="combine-products">
+              <h2 id="combine-products" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                How to Combine Hair Mist, Hair Oil and Hair Butter
               </h2>
-              <p>
-                JJ Haircare Hair Mist is made for a quick refresh between wash days. Its directions are to hold the bottle about 15–20 cm from the hair, mist evenly over damp or dry hair, then smooth through with your hands or a brush. Follow the product directions and adjust how often you use it to suit your routine.
+              <p className="mb-4">
+                Here is one possible routine, not a required LOC/LCO method:
               </p>
-              <p className="mt-4">
-                If you also use hair oil, start with a small amount and follow its label directions. You do not need to use every product every day; notice how your hair responds and keep the routine comfortable and manageable.
-              </p>
-              <p className="mt-4">
-                For hair that needs richer conditioning, a creamy hair butter can complement your routine. Products containing shea butter and aloe vera can help soften dry strands and support moisture retention. Explore{" "}
-                <Link href="/products/hibiscus-hair-butter" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
-                  hibiscus hair butter for natural hair
-                </Link>
-                .
-              </p>
-            </section>
-
-            <section aria-labelledby="simple-routine">
-              <h2 id="simple-routine" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
-                A simple way to rethink your routine
-              </h2>
               <ol className="list-decimal space-y-3 pl-6">
-                <li>Check whether your routine includes a water-based product, not only oil.</li>
-                <li>Use products according to their directions, beginning with a small amount where appropriate.</li>
-                <li>Give your hair time to respond before adding more steps or product.</li>
+                <li>
+                  Start with clean, damp hair or refresh with a water-based product such as{" "}
+                  <Link href="/products/hair-mist" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                    Hair Mist
+                  </Link>.
+                </li>
+                <li>
+                  Use a small amount of{" "}
+                  <Link href="/products/herbal-hair-oil" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                    Herbal Hair Oil
+                  </Link>{" "}
+                  where appropriate to help condition and lubricate strands.
+                </li>
+                <li>
+                  Apply a hair butter where richer conditioning and softness are needed, such as{" "}
+                  <Link href="/products/hibiscus-hair-butter" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                    Hibiscus Hair Butter
+                  </Link>{" "}
+                  or{" "}
+                  <Link href="/products/moringa-hair-butter" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                    Moringa Hair Butter
+                  </Link>.
+                </li>
+                <li>Adjust the amount to your hair thickness, texture and how your hair responds.</li>
               </ol>
               <p className="mt-4">
-                Hair and scalp needs vary. If you have ongoing scalp discomfort or unusual hair loss, ask a qualified health professional rather than relying on a cosmetic product to address it.
+                This is an example, not a mandatory routine. Not everyone needs all three products every day; follow each product’s directions and keep the steps that suit your hair.
               </p>
+            </section>
+
+            <section aria-labelledby="porosity-and-oil">
+              <h2 id="porosity-and-oil" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                Does Hair Porosity Affect How You Use Oil?
+              </h2>
+              <p>
+                Hair porosity can influence how hair responds to products and how much oil feels comfortable. There is no single oil that is best for every low- or high-porosity head of hair. Read our{" "}
+                <Link href="/journal/hair-porosity" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                  Hair Porosity Guide
+                </Link>{" "}
+                for more on noticing what works for your hair.
+              </p>
+            </section>
+
+            <section aria-labelledby="oil-faq">
+              <h2 id="oil-faq" className="mb-5 font-serif text-3xl text-jj-black md:text-4xl">
+                Frequently Asked Questions
+              </h2>
+              <div className="divide-y divide-jj-black/10 border-y border-jj-black/10">
+                <details className="group">
+                  <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium leading-relaxed text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                    Does oil moisturize hair or just seal in moisture?
+                    <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                  </summary>
+                  <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">Oil does not add water, but it can soften hair, improve lubrication and help reduce moisture loss.</p>
+                </details>
+                <details className="group">
+                  <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium leading-relaxed text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                    Should I apply hair oil to wet or dry hair?
+                    <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                  </summary>
+                  <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">It depends on the product and your goal. Some routines use oil after a water-based product; a small amount on dry lengths may also add shine and softness. Follow the product directions.</p>
+                </details>
+                <details className="group">
+                  <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium leading-relaxed text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                    Can I use hair oil without a leave-in conditioner?
+                    <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                  </summary>
+                  <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">Yes, oil can still provide cosmetic benefits, but it does not replace water-based hydration or conditioning.</p>
+                </details>
+                <details className="group">
+                  <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium leading-relaxed text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                    Why does my hair feel dry even after applying oil?
+                    <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                  </summary>
+                  <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">Oil does not supply water, so oil alone may not address a need for water-based hydration or conditioning.</p>
+                </details>
+                <details className="group">
+                  <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium leading-relaxed text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                    Can I use hair oil every day?
+                    <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                  </summary>
+                  <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">Frequency depends on the product, your hair and the amount used. Daily application is not necessary for everyone.</p>
+                </details>
+                <details className="group">
+                  <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium leading-relaxed text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                    Can too much hair oil cause build-up?
+                    <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                  </summary>
+                  <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">Yes. Excess product can accumulate, weigh hair down or make it feel greasy. Use an amount that feels suitable and cleanse when needed.</p>
+                </details>
+                <details className="group">
+                  <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium leading-relaxed text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                    Is hair butter the same as hair oil?
+                    <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                  </summary>
+                  <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">They have different textures and roles. Hair butter is generally richer and creamier, while hair oil is typically more fluid.</p>
+                </details>
+              </div>
+            </section>
+
+            <section aria-labelledby="related-guides">
+              <h2 id="related-guides" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                More Hair-Care Reading
+              </h2>
+              <ul className="space-y-2">
+                <li>
+                  <Link href="/journal/natural-haircare-kenya" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                    Natural Haircare in Kenya: What to Look For
+                  </Link>{" "}
+                  covers water-based products, oils and butters in a simple routine.
+                </li>
+                <li>
+                  <Link href="/journal/herbal-haircare-nairobi" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                    Herbal Haircare in Nairobi: A Simple Ingredient Guide
+                  </Link>{" "}
+                  introduces ingredients used across the JJ Haircare range.
+                </li>
+              </ul>
             </section>
           </div>
 
@@ -179,6 +285,12 @@ export default function OilAndMoistureArticlePage() {
               </Link>
               <Link href="/products/herbal-hair-oil" className="inline-flex min-h-11 items-center gap-2 font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
                 JJ Haircare Herbal Hair Oil <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link href="/products/hibiscus-hair-butter" className="inline-flex min-h-11 items-center gap-2 font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                JJ Haircare Hibiscus Hair Butter <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link href="/products/moringa-hair-butter" className="inline-flex min-h-11 items-center gap-2 font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                JJ Haircare Moringa Hair Butter <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
           </section>
