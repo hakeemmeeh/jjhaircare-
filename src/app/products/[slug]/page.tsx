@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { clip, seoTitle, SITE_URL } from "@/lib/seo";
-import { Bike, Check, MessageCircle, Package } from "lucide-react";
+import { Bike, Check, ChevronDown, MessageCircle, Package } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { notFound } from "next/navigation";
@@ -334,31 +334,49 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                   <h2 id="herbal-oil-faq" className="mb-6 font-serif text-3xl text-jj-black md:text-4xl">
                     Frequently Asked Questions
                   </h2>
-                  <div className="grid gap-4 md:grid-cols-2">
-                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
-                      <h3 className="font-serif text-xl text-jj-black">Is herbal hair oil suitable for natural 4C hair?</h3>
-                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">Yes. It is described for natural, curly and coily hair, including textures from 3A to 4C. Start with a small amount and adjust to your hair.</p>
-                    </article>
-                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
-                      <h3 className="font-serif text-xl text-jj-black">Can I use herbal hair oil on low-porosity hair?</h3>
-                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">The product guidance notes it may suit low-porosity hair that needs lightweight moisture. Begin with a small amount and see how your hair responds.</p>
-                    </article>
-                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
-                      <h3 className="font-serif text-xl text-jj-black">Does hair oil moisturise dry hair?</h3>
-                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">Oil does not add water or replace a water-based moisturiser. It can lubricate strands, reduce friction and help limit moisture loss. See our <Link href="/journal/oil-and-moisture" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">hair oil and moisture guide</Link>.</p>
-                    </article>
-                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
-                      <h3 className="font-serif text-xl text-jj-black">Can I apply hair oil directly to my scalp?</h3>
-                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">Yes. The product directions say to apply it to your scalp and hair. Use a small amount and gently massage your scalp.</p>
-                    </article>
-                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
-                      <h3 className="font-serif text-xl text-jj-black">How much hair oil should I use?</h3>
-                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">Start with a small amount, then adjust it to your hair’s length and thickness. The product directions do not specify a fixed amount or frequency.</p>
-                    </article>
-                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
-                      <h3 className="font-serif text-xl text-jj-black">What oils are included in JJ Haircare Herbal Hair Oil?</h3>
-                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">The product information lists coconut, sunflower and castor oils. Check the ingredient list printed on the bottle for the complete formula.</p>
-                    </article>
+                  <div className="divide-y divide-jj-black/10 border-y border-jj-black/10">
+                    <details className="group">
+                      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                        Is herbal hair oil suitable for natural 4C hair?
+                        <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                      </summary>
+                      <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">Yes. It is described for natural, curly and coily hair, including textures from 3A to 4C. Start with a small amount and adjust to your hair.</p>
+                    </details>
+                    <details className="group">
+                      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                        Can I use herbal hair oil on low-porosity hair?
+                        <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                      </summary>
+                      <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">The product guidance notes it may suit low-porosity hair that needs lightweight moisture. Begin with a small amount and see how your hair responds.</p>
+                    </details>
+                    <details className="group">
+                      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                        Does hair oil moisturise dry hair?
+                        <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                      </summary>
+                      <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">Oil does not add water or replace a water-based moisturiser. It can lubricate strands, reduce friction and help limit moisture loss. See our <Link href="/journal/oil-and-moisture" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">hair oil and moisture guide</Link>.</p>
+                    </details>
+                    <details className="group">
+                      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                        Can I apply hair oil directly to my scalp?
+                        <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                      </summary>
+                      <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">Yes. The product directions say to apply it to your scalp and hair. Use a small amount and gently massage your scalp.</p>
+                    </details>
+                    <details className="group">
+                      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                        How much hair oil should I use?
+                        <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                      </summary>
+                      <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">Start with a small amount, then adjust it to your hair’s length and thickness. The product directions do not specify a fixed amount or frequency.</p>
+                    </details>
+                    <details className="group">
+                      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                        What oils are included in JJ Haircare Herbal Hair Oil?
+                        <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                      </summary>
+                      <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">The product information lists coconut, sunflower and castor oils. Check the ingredient list printed on the bottle for the complete formula.</p>
+                    </details>
                   </div>
                 </section>
               </div>
