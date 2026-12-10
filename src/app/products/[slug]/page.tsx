@@ -61,6 +61,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   if (!product) {
     notFound();
   }
+  const isHerbalHairOil = product.slug === "herbal-hair-oil";
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -245,21 +246,23 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                       </ul>
                     ),
                   },
-                  {
-                    title: "How to Use",
-                    body: (
-                      <ol className="space-y-3 text-jj-charcoal/80 font-light leading-relaxed">
-                        {product.howToUse.split("\n").filter(Boolean).map((step, i) => (
-                          <li key={i} className="flex items-start gap-3">
-                            <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-jj-black/30 font-mono text-xs text-jj-black">
-                              {i + 1}
-                            </span>
-                            <span>{step.replace(/^\s*\d+[.)]\s*/, "")}</span>
-                          </li>
-                        ))}
-                      </ol>
-                    ),
-                  },
+                  ...(!isHerbalHairOil
+                    ? [{
+                        title: "How to Use",
+                        body: (
+                          <ol className="space-y-3 text-jj-charcoal/80 font-light leading-relaxed">
+                            {product.howToUse.split("\n").filter(Boolean).map((step, i) => (
+                              <li key={i} className="flex items-start gap-3">
+                                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-jj-black/30 font-mono text-xs text-jj-black">
+                                  {i + 1}
+                                </span>
+                                <span>{step.replace(/^\s*\d+[.)]\s*/, "")}</span>
+                              </li>
+                            ))}
+                          </ol>
+                        ),
+                      }]
+                    : []),
                   {
                     title: "Ingredients",
                     body: <p className="text-jj-charcoal/70 font-light leading-relaxed">{product.ingredients}</p>,
@@ -277,6 +280,90 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
             </div>
           </div>
+
+          {isHerbalHairOil && (
+            <div className="mt-16 border-t border-jj-black/10 pt-12 md:mt-20 md:pt-16">
+              <div className="mx-auto max-w-4xl space-y-10">
+                <section aria-labelledby="herbal-oil-for">
+                  <h2 id="herbal-oil-for" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    Who Is JJ Haircare Herbal Hair Oil For?
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    JJ Haircare Herbal Hair Oil is a natural hair oil for natural, curly and coily hair, including textures from 3A to 4C. It is intended for people looking to nourish their hair, care for their scalp and help reduce breakage. Product guidance notes that it may suit low-porosity hair seeking lightweight moisture and high-porosity hair looking for strengthening support. Read our{" "}
+                    <Link href="/journal/hair-porosity" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      hair porosity guide
+                    </Link>{" "}
+                    if you are unsure which description fits your hair.
+                  </p>
+                </section>
+
+                <section aria-labelledby="herbal-oil-benefits">
+                  <h2 id="herbal-oil-benefits" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    How Does Herbal Hair Oil Help Your Hair?
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    Hair oil can lubricate strands, reduce friction and help limit moisture loss. It does not add water, so it cannot replace a water-based moisturiser. If your hair needs hydration, use a water-based step such as{" "}
+                    <Link href="/products/hair-mist" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      Hair Mist
+                    </Link>{" "}
+                    before applying oil. Learn more in our{" "}
+                    <Link href="/journal/oil-and-moisture" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      guide to hair oil and moisture
+                    </Link>
+                    .
+                  </p>
+                </section>
+
+                <section aria-labelledby="herbal-oil-how-to-use">
+                  <h2 id="herbal-oil-how-to-use" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    How to Use JJ Haircare Herbal Hair Oil
+                  </h2>
+                  <ol className="space-y-3 text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    {product.howToUse.split("\n").filter(Boolean).map((step, i) => (
+                      <li key={i} className="flex items-start gap-3">
+                        <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-jj-black/30 font-mono text-xs text-jj-black">
+                          {i + 1}
+                        </span>
+                        <span>{step.replace(/^\s*\d+[.)]\s*/, "")}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </section>
+
+                <section aria-labelledby="herbal-oil-faq">
+                  <h2 id="herbal-oil-faq" className="mb-6 font-serif text-3xl text-jj-black md:text-4xl">
+                    Frequently Asked Questions
+                  </h2>
+                  <div className="grid gap-4 md:grid-cols-2">
+                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
+                      <h3 className="font-serif text-xl text-jj-black">Is herbal hair oil suitable for natural 4C hair?</h3>
+                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">Yes. It is described for natural, curly and coily hair, including textures from 3A to 4C. Start with a small amount and adjust to your hair.</p>
+                    </article>
+                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
+                      <h3 className="font-serif text-xl text-jj-black">Can I use herbal hair oil on low-porosity hair?</h3>
+                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">The product guidance notes it may suit low-porosity hair that needs lightweight moisture. Begin with a small amount and see how your hair responds.</p>
+                    </article>
+                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
+                      <h3 className="font-serif text-xl text-jj-black">Does hair oil moisturise dry hair?</h3>
+                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">Oil does not add water or replace a water-based moisturiser. It can lubricate strands, reduce friction and help limit moisture loss. See our <Link href="/journal/oil-and-moisture" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">hair oil and moisture guide</Link>.</p>
+                    </article>
+                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
+                      <h3 className="font-serif text-xl text-jj-black">Can I apply hair oil directly to my scalp?</h3>
+                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">Yes. The product directions say to apply it to your scalp and hair. Use a small amount and gently massage your scalp.</p>
+                    </article>
+                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
+                      <h3 className="font-serif text-xl text-jj-black">How much hair oil should I use?</h3>
+                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">Start with a small amount, then adjust it to your hair’s length and thickness. The product directions do not specify a fixed amount or frequency.</p>
+                    </article>
+                    <article className="rounded-2xl border border-jj-black/10 bg-white/60 p-5 md:p-6">
+                      <h3 className="font-serif text-xl text-jj-black">What oils are included in JJ Haircare Herbal Hair Oil?</h3>
+                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">The product information lists coconut, sunflower and castor oils. Check the ingredient list printed on the bottle for the complete formula.</p>
+                    </article>
+                  </div>
+                </section>
+              </div>
+            </div>
+          )}
 
           {product.slug === "hibiscus-hair-butter" && (
             <div className="mt-16 border-t border-jj-black/10 pt-12 md:mt-20 md:pt-16">

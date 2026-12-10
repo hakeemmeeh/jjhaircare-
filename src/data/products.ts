@@ -51,7 +51,7 @@ export const PRODUCTS: Product[] = [
     badge: "Best seller",
     benefits: ["Nourishes hair", "Strengthens hair", "Promotes hair growth", "Reduces hair breakage"],
     ingredients: "A blend of natural herbal oils — including coconut, sunflower and castor oil — infused with herbs known to nourish the scalp and strengthen strands. 100% natural, no mineral oil or parabens. The full ingredient list is printed on the bottle.",
-    howToUse: "Pour a small amount into your palm and work it through your scalp and hair.",
+    howToUse: "1. Start with a small amount\n2. Apply to your scalp and hair as directed\n3. Gently massage your scalp\n4. Distribute through your hair, focusing on the lengths and ends\n5. Adjust the amount according to your hair length and thickness",
     hairTypes: "Good for natural, curly and coily hair (3A–4C). Especially helpful for low-porosity hair that needs lightweight moisture and for high-porosity hair that needs strengthening.",
   },
   {
