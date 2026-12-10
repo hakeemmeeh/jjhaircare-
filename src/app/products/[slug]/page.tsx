@@ -84,6 +84,41 @@ const MORINGA_HAIR_BUTTER_FAQS = [
   },
 ];
 
+const HAIR_MIST_FAQS = [
+  {
+    question: "Can I use Hair Mist every day?",
+    answer: "The product is described as an everyday mist. Reapply through the day whenever your hair needs a refresh, adjusting to your hair's needs.",
+  },
+  {
+    question: "Can I apply Hair Mist to dry hair?",
+    answer: "Yes. The directions say to mist evenly over damp or dry hair.",
+  },
+  {
+    question: "Is Hair Mist suitable for 4C hair?",
+    answer: "Yes. It is suitable for all hair types, especially curly and coily hair from 3A to 4C.",
+  },
+  {
+    question: "Can I use Hair Mist between wash days?",
+    answer: "Yes. It is designed to refresh hair between wash days and can be reapplied when your hair needs a refresh.",
+  },
+  {
+    question: "Does Hair Mist replace hair oil or hair butter?",
+    answer: "No. Hair Mist is a lightweight spray for refreshing hair; hair oil and hair butter are separate conditioning steps.",
+  },
+  {
+    question: "Can I use Hair Mist before applying hair butter?",
+    answer: "Yes. It can be used as a lightweight step before hair butter when layering products.",
+  },
+  {
+    question: "Does Hair Mist help reduce frizz?",
+    answer: "Reducing frizz is one of the listed product benefits. It is also described as suitable for refreshing hair and adding shine.",
+  },
+  {
+    question: "Is Hair Mist suitable for colour-treated hair?",
+    answer: "Yes. The product information says it is safe for colour-treated hair.",
+  },
+];
+
 const BUNDLE_DISCOUNT = 0.1; // 10% off when buying the routine
 
 function priceOf(p?: string): number {
@@ -130,6 +165,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const isHerbalHairOil = product.slug === "herbal-hair-oil";
   const isScalpDetoxMask = product.slug === "scalp-detox-mask";
   const isMoringaHairButter = product.slug === "moringa-hair-butter";
+  const isHairMist = product.slug === "hair-mist";
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -314,7 +350,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                       </ul>
                     ),
                   },
-                  ...(!isHerbalHairOil && !isScalpDetoxMask && !isMoringaHairButter
+                  ...(!isHerbalHairOil && !isScalpDetoxMask && !isMoringaHairButter && !isHairMist
                     ? [{
                         title: "How to Use",
                         body: (
@@ -366,7 +402,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                     Why Use a Scalp Detox Mask?
                   </h2>
                   <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
-                    Styling creams, gels and oils can leave residue on the hair and scalp over time. Regular cleansing helps remove product build-up as part of a hair-care routine. A scalp cleansing mask can be one option for that step; it does not treat scalp diseases or medical conditions. For more routine guidance, read our{" "}
+                    Styling creams, gels and oils can leave residue on the hair and scalp over time. Regular cleansing helps remove product build-up as part of a hair-care routine. A scalp cleansing mask can be one option for that step; it does not treat scalp diseases or medical conditions. For more routine guidance, read                     Our{" "}
                     <Link href="/journal/natural-haircare-kenya" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
                       guide to natural haircare in Kenya
                     </Link>
@@ -679,6 +715,110 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
                   </h2>
                   <div className="divide-y divide-jj-black/10 border-y border-jj-black/10">
                     {MORINGA_HAIR_BUTTER_FAQS.map(({ question, answer }) => (
+                      <details key={question} className="group">
+                        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
+                          {question}
+                          <ChevronDown className="h-5 w-5 shrink-0 text-jj-gold transition-transform duration-200 group-open:rotate-180" aria-hidden="true" />
+                        </summary>
+                        <p className="pb-5 pr-8 leading-relaxed text-jj-charcoal/80">{answer}</p>
+                      </details>
+                    ))}
+                  </div>
+                </section>
+              </div>
+            </div>
+          )}
+
+          {isHairMist && (
+            <div className="mt-16 border-t border-jj-black/10 pt-12 md:mt-20 md:pt-16">
+              <div className="mx-auto max-w-4xl space-y-10">
+                <section aria-labelledby="hair-mist-what">
+                  <h2 id="hair-mist-what" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    What Does a Hair Mist Do?
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    A hair mist is a lightweight spray you can use to refresh hair between wash days. Unlike an oil or butter, it is made to mist through the hair rather than leave a richer coating. It can help refresh curls and coils, improve the appearance of shine and manage frizz without the feel of a heavy cream or butter. Read our{" "}
+                    <Link href="/journal/oil-and-moisture" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      guide to hair oil and moisture
+                    </Link>{" "}
+                    for more on how these product types differ.
+                  </p>
+                </section>
+
+                <section aria-labelledby="hair-mist-for">
+                  <h2 id="hair-mist-for" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    Who Is JJ Haircare Hair Mist For?
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    Hair Mist is intended for all hair types, especially curly and coily hair from 3A to 4C. Its lightweight spray format is useful for refreshing hair between wash days, refreshing curls, managing frizz and adding shine, particularly if you prefer a mist to a heavier cream or butter. Our{" "}
+                    <Link href="/journal/hair-porosity" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
+                      Hair Porosity Guide
+                    </Link>{" "}
+                    offers more context on understanding your hair&apos;s needs.
+                  </p>
+                </section>
+
+                <section aria-labelledby="hair-mist-how-to-use">
+                  <h2 id="hair-mist-how-to-use" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    How to Use Hair Mist in Your Hair-Care Routine
+                  </h2>
+                  <ol className="space-y-3 text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    {product.howToUse.split("\n").filter(Boolean).map((step, i) => (
+                      <li key={i} className="flex items-start gap-3">
+                        <span className="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-jj-black/30 font-mono text-xs text-jj-black">
+                          {i + 1}
+                        </span>
+                        <span>{step.replace(/^\s*\d+[.)]\s*/, "")}</span>
+                      </li>
+                    ))}
+                  </ol>
+                  <p className="mt-5 leading-relaxed text-jj-charcoal/80">
+                    Use it between wash days or to refresh curls in the morning. If layering products, apply Hair Mist before a hair butter. Start with an even, light mist and adjust the amount to what your hair needs.
+                  </p>
+                </section>
+
+                <section aria-labelledby="hair-mist-comparison">
+                  <h2 id="hair-mist-comparison" className="mb-5 font-serif text-3xl text-jj-black md:text-4xl">
+                    Hair Mist vs Hair Oil vs Hair Butter
+                  </h2>
+                  <div className="grid gap-4 sm:grid-cols-3">
+                    <div className="rounded-2xl border border-jj-black/10 bg-white/60 p-5">
+                      <h3 className="font-serif text-xl text-jj-black">Hair Mist</h3>
+                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">A lightweight spray for refreshing hair, curls and coils between wash days.</p>
+                    </div>
+                    <div className="rounded-2xl border border-jj-black/10 bg-white/60 p-5">
+                      <h3 className="font-serif text-xl text-jj-black">
+                        <Link href="/products/herbal-hair-oil" className="underline underline-offset-4 hover:text-jj-forest">Herbal Hair Oil</Link>
+                      </h3>
+                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">An oil-based conditioning step that can help lubricate strands and reduce moisture loss.</p>
+                    </div>
+                    <div className="rounded-2xl border border-jj-black/10 bg-white/60 p-5">
+                      <h3 className="font-serif text-xl text-jj-black">Hair Butter</h3>
+                      <p className="mt-2 leading-relaxed text-jj-charcoal/80">
+                        A richer conditioning step for softness that can help reduce moisture loss. Explore{" "}
+                        <Link href="/products/hibiscus-hair-butter" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">Hibiscus Hair Butter</Link>{" "}
+                        or{" "}
+                        <Link href="/products/moringa-hair-butter" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">Moringa Hair Butter</Link>.
+                      </p>
+                    </div>
+                  </div>
+                </section>
+
+                <section aria-labelledby="hair-mist-ingredients">
+                  <h2 id="hair-mist-ingredients" className="mb-3 font-serif text-3xl text-jj-black md:text-4xl">
+                    Featured Ingredients
+                  </h2>
+                  <p className="text-base leading-8 text-jj-charcoal/80 md:text-lg">
+                    The lightweight formula features floral waters, aloe vera juice and natural oils. Floral waters and aloe vera juice are commonly used in lightweight, water-based hair-care products, while natural oils are used as emollients to condition and soften. These are general cosmetic roles, not guaranteed results; the full ingredient list is printed on the bottle.
+                  </p>
+                </section>
+
+                <section aria-labelledby="hair-mist-faq">
+                  <h2 id="hair-mist-faq" className="mb-6 font-serif text-3xl text-jj-black md:text-4xl">
+                    Frequently Asked Questions
+                  </h2>
+                  <div className="divide-y divide-jj-black/10 border-y border-jj-black/10">
+                    {HAIR_MIST_FAQS.map(({ question, answer }) => (
                       <details key={question} className="group">
                         <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4 font-medium text-jj-black transition-colors hover:text-jj-forest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest [&::-webkit-details-marker]:hidden">
                           {question}
