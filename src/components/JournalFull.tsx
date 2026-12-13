@@ -4,6 +4,13 @@ import { ArrowRight } from "lucide-react";
 
 const articles = [
   {
+    href: "/journal/how-to-moisturize-natural-hair",
+    category: "Natural hair",
+    title: "How to Moisturize Natural Hair: A Practical Guide",
+    excerpt: "Simple ways to hydrate natural hair, build a gentle routine and recognise when hair may feel dry.",
+    image: "/images/complete-natural-collection.png",
+  },
+  {
     href: "/journal/hair-porosity",
     category: "Hair type",
     title: "Hair Porosity: How to Tell What Your Hair Needs",
