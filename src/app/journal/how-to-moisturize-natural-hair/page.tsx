@@ -165,11 +165,11 @@ export default function HowToMoisturizeNaturalHairArticle() {
                 <Link href="/products/moringa-hair-butter" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
                   Moringa Hair Butter
                 </Link>{" "}
-                for fine-to-medium strands, or{" "}
+                for natural, curly and coily hair (3A–4C), especially fine-to-medium strands that need moisture without heavy buildup; it is also suited to protective styling and twist-outs. For dry, damaged or colour-treated hair (3A–4C),{" "}
                 <Link href="/products/hibiscus-hair-butter" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
                   Hibiscus Hair Butter
                 </Link>{" "}
-                for a richer conditioning step. You can also read our{" "}
+                is a richer option described for thick, high-porosity hair that needs deep, longer-lasting moisture. You can also read our{" "}
                 <Link href="/journal/natural-haircare-kenya" className="font-medium text-jj-forest underline underline-offset-4 hover:text-jj-olive">
                   simple natural haircare routine guide
                 </Link>.
@@ -223,9 +223,14 @@ export default function HowToMoisturizeNaturalHairArticle() {
             <p className="mt-3 leading-relaxed text-jj-charcoal/75">
               Explore more practical guidance on hair oils, porosity and natural haircare.
             </p>
-            <Link href="/journal" className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-full bg-jj-forest px-5 py-3 text-sm font-medium text-jj-paper">
-              Browse the Journal <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+            <div className="mt-5 flex flex-wrap gap-3">
+              <Link href="/products" className="inline-flex min-h-11 items-center gap-2 rounded-full bg-jj-forest px-5 py-3 text-sm font-medium text-jj-paper transition-colors hover:bg-jj-forest-soft">
+                Explore the product collection <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link href="/journal" className="inline-flex min-h-11 items-center gap-2 rounded-full border border-jj-forest/30 px-5 py-3 text-sm font-medium text-jj-forest transition-colors hover:bg-jj-forest/5">
+                Browse the Journal <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
           </aside>
 
           <Link
