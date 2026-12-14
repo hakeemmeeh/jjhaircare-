@@ -101,6 +101,11 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    other: {
+      "msvalidate.01": "E74E6825570763E8382C0E5C21C7208C",
+    },
+  },
 };
 
 export default function RootLayout({
