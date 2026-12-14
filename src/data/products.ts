@@ -6,6 +6,7 @@ export type Product = {
   description: string;
   /** Shown as-is. Leave unset to show "Message us for price". */
   price?: string;
+  availability?: "InStock" | "BackOrder";
   size?: string;
   image: string;
   /** Additional photos for the product gallery. */

@@ -196,7 +196,9 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             url: `${SITE_URL}/products/${product.slug}`,
             priceCurrency: 'KES',
             price: product.price.replace(/[^0-9.]/g, ''),
-            availability: 'https://schema.org/InStock',
+            ...(product.availability
+              ? { availability: `https://schema.org/${product.availability}` }
+              : {}),
             itemCondition: 'https://schema.org/NewCondition',
             hasMerchantReturnPolicy: {
               '@type': 'MerchantReturnPolicy',
