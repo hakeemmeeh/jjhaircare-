@@ -9,13 +9,23 @@ export default function ProductCard({
   product,
   sizes = "(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw",
   linkText,
+  variant = "standard",
+  collectionDescription,
 }: {
   product: Pick<Product, "name" | "slug" | "description" | "tagline" | "price" | "image" | "hoverImage" | "imageFit" | "badge">;
   sizes?: string;
   linkText?: string;
+  variant?: "standard" | "collection";
+  collectionDescription?: string;
 }) {
   const fit = product.imageFit ?? "cover";
   const shortName = product.name.replace("JJ Haircare ", "");
+  const isCollection = variant === "collection";
+  const badge =
+    isCollection && product.badge === "Best seller" ? undefined : product.badge;
+  const cardDescription = isCollection
+    ? collectionDescription ?? product.description
+    : product.tagline ?? product.description;
 
   return (
     <article className="group relative flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-jj-forest/[0.08] bg-white shadow-[0_16px_40px_-20px_rgba(24,60,50,0.25)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_30px_60px_-24px_rgba(24,60,50,0.35)]">
@@ -44,9 +54,9 @@ export default function ProductCard({
           )}
         </Link>
 
-        {product.badge && (
+        {badge && (
           <span className="pointer-events-none absolute left-4 top-4 z-10 rounded-full bg-white/95 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-jj-gold shadow-sm">
-            {product.badge}
+            {badge}
           </span>
         )}
 
@@ -68,18 +78,20 @@ export default function ProductCard({
         </div>
 
         <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-jj-charcoal/65">
-          {product.tagline ?? product.description}
+          {cardDescription}
         </p>
 
         <div className="mt-5 flex min-h-11 items-center gap-3">
-          <Link
-            href={`/products/${product.slug}`}
-            aria-label={`View ${shortName} details`}
-            title="View product details"
-            className="flex h-11 w-11 items-center justify-center rounded-full border border-jj-forest/20 bg-white text-jj-forest shadow-sm transition-colors hover:bg-jj-forest hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest"
-          >
-            <Eye className="h-4 w-4" aria-hidden="true" />
-          </Link>
+          {!isCollection && (
+            <Link
+              href={`/products/${product.slug}`}
+              aria-label={`View ${shortName} details`}
+              title="View product details"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-jj-forest/20 bg-white text-jj-forest shadow-sm transition-colors hover:bg-jj-forest hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-jj-forest"
+            >
+              <Eye className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          )}
           <a
             href={whatsappOrderUrl(
               `Hi JJ Haircare, I'd like to order ${shortName}${product.price ? ` (${product.price})` : ""}. Please let me know the delivery options.`
@@ -88,9 +100,14 @@ export default function ProductCard({
             rel="noopener noreferrer"
             aria-label={`Order ${shortName} on WhatsApp`}
             title="Order on WhatsApp"
-            className="flex h-11 w-11 items-center justify-center rounded-full bg-[#25D366] text-white shadow-sm transition-colors hover:bg-[#1fb95a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#128C7E]"
+            className={
+              isCollection
+                ? "inline-flex h-11 min-h-11 flex-1 items-center justify-center gap-2 rounded-full bg-[#25D366] px-4 text-sm font-medium text-white shadow-sm transition-colors hover:bg-[#1fb95a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#128C7E]"
+                : "flex h-11 w-11 items-center justify-center rounded-full bg-[#25D366] text-white shadow-sm transition-colors hover:bg-[#1fb95a] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#128C7E]"
+            }
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
+            {isCollection && <span>Order on WhatsApp</span>}
           </a>
         </div>
       </div>
